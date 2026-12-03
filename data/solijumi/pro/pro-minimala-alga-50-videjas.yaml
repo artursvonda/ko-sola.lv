@@ -18,3 +18,12 @@ avoti:
 nesakritiba: CVK sola "piesaistīsim vidējai algai" bez mēra; paplašinātā programma — "vismaz 50% apmērā no valstī vidējās algas".
 piezimes: "CVK citāts no nodaļas DZĪVES DĀRDZĪBAS MAZINĀŠANA (punkts paplašinātajā programmā ir 14. nodaļā → šī izpilde). Vērtē pēc 50%. Atbildīgā: minimālo algu nosaka MK noteikumi, ko sagatavo LM."
 jautajums: ""
+statusa_mainas:
+  - datums: 2026-12-03
+    statuss: procesa
+    notikumi: [2026-12-03-mk-minimala-alga-820-eiro-2027]
+    pamatojums: >-
+      MK noteikumi Nr. 705, publicēti "Latvijas Vēstnesī" 03.12.2026, paaugstina minimālo mēneša
+      darba algu no 780 līdz 820 euro no 01.01.2027 — datēts formāls solis ceļā uz solīto minimālo algu vismaz 50% apmērā no vidējās algas (vērtēšanas mērs — paplašinātā programma)
+      (vertesana.md, Procesā). Daļēji izpildīts nav piešķirts, jo paaugstinājums stājas spēkā tikai
+      01.01.2027 un attiecība pret vidējo algu nav pārbaudīta CSP datos.
