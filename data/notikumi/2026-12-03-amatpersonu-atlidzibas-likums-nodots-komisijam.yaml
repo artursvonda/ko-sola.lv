@@ -1,0 +1,40 @@
+id: 2026-12-03-amatpersonu-atlidzibas-likums-nodots-komisijam
+datums: 2026-12-03
+nosaukums: Saeima nodod komisijām MK likumprojektu par amatpersonu bāzes mēnešalgu saglabāšanu 2027. gadā (45/Lp15)
+apraksts: >-
+  15. Saeima 03.12.2026 sēdē (rudens sesijas 11. sēde) Prezidija ziņojumā nodeva komisijām Ministru
+  kabineta 02.12.2026 iesniegto likumprojektu "Grozījumi Valsts un pašvaldību institūciju amatpersonu
+  un darbinieku atlīdzības likumā" (45/Lp15); atbildīgā — Budžeta un finanšu (nodokļu) komisija.
+  Darba kārtības datos likumprojekts nav atzīmēts kā steidzams. Pēc MK 01.12.2026 relīzes
+  likumprojekts paredz 2027. gadā saglabāt bāzes mēnešalgas līdzšinējā līmenī (bāzes mēnešalga
+  1237,06 €), no kuras atkarīga arī vairāku amatpersonu grupu atlīdzība (tostarp Valsts prezidenta,
+  Ministru prezidenta, ministru, Saeimas deputātu, tiesnešu un prokuroru), un pagarināt līdz
+  01.01.2031 termiņu, līdz kuram pašvaldībām jānodrošina mēnešalgas ne zemākas par mēnešalgu grupas
+  minimumu; spēkā plānots no 01.01.2027.
+avoti:
+  - url: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/31f6eeb3-b2bb-40c4-a6ed-6c37d60cb559/download/15.saeimas-2026.gada-rudens-sesija-11-dkp.xml
+    veids: saeima
+  - url: https://www.mk.gov.lv/lv/jaunums/valdiba-atbalsta-valsts-un-pasvaldibu-amatpersonu-atlidzibas-iesaldesanu-2027-gada
+    veids: mk
+solijumi:
+  - id: lpv-valsts-algu-fonda-iesaldesana-4-gadi
+    virziens: par
+    pamatojums: >-
+      Saeimā iesniegtais likumprojekts 2027. gadā aptur bāzes mēnešalgu un no tām atkarīgās amatpersonu
+      atlīdzības pieaugumu — daļējs solis algu fonda iesaldēšanas virzienā (viens gads, tikai bāzes
+      mēnešalgas, nevis viss valsts iestāžu un kapitālsabiedrību algu fonds uz 4 gadiem).
+piezimes: >-
+  Avots ir Saeimas darba kārtības atvērtie dati (03.12.2026 sēde, punkts Nr. 28: 45/Lp15, iesniedzējs
+  Ministru kabinets, iesniegts 02.12.2026, atbildīgā Budžeta un finanšu (nodokļu) komisija, iznākums
+  "Nod. kom.", steidzamība — nav). Likumprojekta saturs — pēc MK 01.12.2026 relīzes; saistība ar
+  45/Lp15 noteikta pēc identiska nosaukuma, iesniedzēja (MK) un iesniegšanas datuma dienu pēc MK
+  sēdes; likumprojekta teksts (LIVS) nav atvērts (robots.txt). Relīze minēja plānu iesniegt
+  steidzamības kārtībā, bet darba kārtības datos steidzamība nav atzīmēta. MK lēmums (01.12.2026) ir
+  atsevišķs Notikums (PR #154, zars notikums/2026-12-01-mk-amatpersonu-bazes-algu-iesaldesana-2027);
+  galīgais lasījums — atsevišķs Notikums.
+jautajums: >-
+  Vai likumprojekta 45/Lp15 iesniegšana Saeimā ir pietiekams "formāls solis" (vertesana.md, Procesā)
+  Solījumam lpv-valsts-algu-fonda-iesaldesana-4-gadi, ja tas iesaldē tikai bāzes mēnešalgas un tikai
+  2027. gadam, nevis visu valsts iestāžu un kapitālsabiedrību algu fondu uz 4 gadiem? Tas pats jautājums
+  kā PR #154 (MK 01.12.2026); Statuss nav mainīts. Ja atbilde ir "jā", Procesā noteicošais Notikums
+  būtu šis (iesniegšana Saeimā 02.12., nodošana komisijām 03.12.2026).
