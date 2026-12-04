@@ -1,0 +1,39 @@
+id: 2026-12-03-saeima-noraida-fondeto-pensiju-grozijumus
+datums: 2026-12-03
+nosaukums: Saeima noraida likumprojekta "Grozījumi Valsts fondēto pensiju likumā" (18/Lp15) nodošanu komisijām
+apraksts: >-
+  15. Saeima 2026. gada 3. decembra sēdē (rudens sesijas 11. sēde) noraidīja likumprojekta
+  "Grozījumi Valsts fondēto pensiju likumā" (18/Lp15) nodošanu komisijām: par 29, pret 32,
+  atturas 27. Likumprojektu iesniedza 6 deputāti, tostarp Edmunds Zivtiņš.
+avoti:
+  - url: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/31f6eeb3-b2bb-40c4-a6ed-6c37d60cb559/download/15.saeimas-2026.gada-rudens-sesija-11-dkp.xml
+    veids: saeima
+  - url: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/e7e52bb8-8fd2-408d-acf8-34023fde7dcc/download/15.saeimas-2026.gada-rudens-sesija-11-vote.xml
+    veids: saeima
+  - url: https://www.lsm.lv/raksts/zinas/ekonomika/03.12.2026-ari-jaunais-saeimas-sasaukums-noraida-latvija-pirmaja-vieta-priekslikumu-laut-priekslaicigi-iznemt-2-pensiju-limena-uzkrajumus.a674562/
+    veids: zinas
+solijumi:
+  - id: lpv-otra-pensiju-limena-uzkrajumu-izmaksa
+    virziens: pret
+    pamatojums: >-
+      Saeima noraidīja nodošanu komisijām likumprojektam, kas pēc ziņas norādes ļautu priekšlaicīgi
+      izņemt 2. pensiju līmeņa uzkrājumus, tātad šis likumprojekts solītās tiesības izņemt līdzekļus
+      no 2. pensiju līmeņa neieviesīs.
+  - id: sv-pensiju-2-limena-iznemsana
+    virziens: pret
+    pamatojums: >-
+      Saeima noraidīja nodošanu komisijām likumprojektam, kas pēc ziņas norādes ļautu priekšlaicīgi
+      izņemt 2. pensiju līmeņa uzkrājumus, tātad šis likumprojekts solīto 2. līmeņa izņemšanas
+      atļaušanu neieviesīs.
+piezimes: >-
+  Balsojums par nodošanu komisijām (VOTING_ID a74c1a02-58f9-4c35-acec-6ab0f1f5f964, 14:31:28);
+  darba kārtības failā iznākums "Noraidīts". Likumprojekta saturu oficiālā avotā (LIVS) pārbaudīt
+  nevarēja: ka likumprojekts ļautu priekšlaicīgi izņemt 2. pensiju līmeņa uzkrājumus, ir tikai LSM
+  ziņas norāde. Statuss nemainās: noraidīta tikai šī likumprojekta nodošana komisijām, ceļš uz
+  iznākumu šajā sasaukumā paliek atvērts (cits likumprojekts iespējams) — pēc vertesana.md tas
+  Nav izpildīts nedod. LSM ziņa — tikai norāde.
+jautajums: >-
+  Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-03 "18/Lp15") — pievienot
+  `balsojums` ar rīku. Lūdzu arī pārbaudīt LIVS likumprojekta 18/Lp15 saturu: vai tas tiešām paredz
+  2. pensiju līmeņa uzkrājumu (priekšlaicīgu) izņemšanu (to norāda tikai LSM ziņa), un vai tā
+  ietekme uz lpv-otra-pensiju-limena-uzkrajumu-izmaksa un sv-pensiju-2-limena-iznemsana ir tieša.
