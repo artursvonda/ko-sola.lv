@@ -21,3 +21,11 @@ avoti:
 nesakritiba: "CVK programma sola „pārtrauksim ekonomisko ietekmējamību no Krievijas un Baltkrievijas” bez mēra, bet paplašinātā programma — konkrēti „Pilnībā pārtrauksim preču un pakalpojumu importu un eksportu”; vērtē pēc šī mēra."
 piezimes: "CVK teikumā trīs atsevišķi darbības vārdi — dalīts (spiediens — jv-krievijas-atbildiba-un-izolacija, sankcijas — jv-sankciju-pret-krieviju-pastiprinasana). Apvienots (§4): paplašinātā programma CVK apņemšanos konkretizē ar mērāmu iznākumu (pilnīga preču un pakalpojumu tirdzniecības pārtraukšana); cita atbilstoša punkta paplašinātajā programmā nav. Robežgadījums: „ekonomiskā ietekmējamība” var aptvert arī, piem., investīcijas un tranzītu, tomēr vērtē pēc paplašinātās programmas mēra. Pārbaudāms: tirdzniecība pilnībā pārtraukta vai nē. Atbildīgā iestāde neskaidra: ĀM izvēlēta kā sankciju politikas koordinētāja (pieņēmums, nav pārbaudīts), EM (ārējā tirdzniecība) papildu."
 jautajums: ""
+statusa_mainas:
+  - datums: 2026-12-04
+    statuss: daleji-izpildits
+    notikumi: [2026-12-04-mk-partikas-importa-aizliegums-krievija-baltkrievija]
+    pamatojums: >-
+      Izsludināti MK noteikumi Nr. 712 (spēkā no 05.12.2026) aizliedz ievest no Krievijas un
+      Baltkrievijas lauksaimniecības, lopbarības un pārtikas produktus (KN 1., 3., 4., 7.–23. nodaļa) —
+      daļa no solītā iznākuma: aizliegts tikai šo preču imports, bet pārējo preču un pakalpojumu imports un eksports nav pārtraukts (vertesana.md: Daļēji izpildīts).
