@@ -17,3 +17,11 @@ avoti:
 nesakritiba: ""
 piezimes: "Atbildīgā: tirdzniecības politika — EM; ja to īsteno kā nacionālās sankcijas — ĀM (papildu)."
 jautajums: ""
+statusa_mainas:
+  - datums: 2026-12-04
+    statuss: daleji-izpildits
+    notikumi: [2026-12-04-mk-partikas-importa-aizliegums-krievija-baltkrievija]
+    pamatojums: >-
+      Izsludināti MK noteikumi Nr. 712 (spēkā no 05.12.2026) aizliedz ievest no Krievijas un
+      Baltkrievijas lauksaimniecības, lopbarības un pārtikas produktus (KN 1., 3., 4., 7.–23. nodaļa) —
+      daļa no solītā iznākuma: aizliegts tikai šo preču imports, bet pārējo preču imports un eksports nav pārtraukts (vertesana.md: Daļēji izpildīts).
