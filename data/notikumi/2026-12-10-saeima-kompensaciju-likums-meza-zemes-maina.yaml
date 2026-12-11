@@ -1,0 +1,34 @@
+id: 2026-12-10-saeima-kompensaciju-likums-meza-zemes-maina
+datums: 2026-12-10
+nosaukums: Saeima turpinās skatīt grozījumus kompensāciju likumā par aizsargājamām teritorijām (meža zemes maiņa)
+apraksts: >-
+  Saeimas 10.12.2026 aktualitāte par aizsargājamo teritoriju likumprojektu pārņemšanu norāda, ka
+  deputāti turpinās skatīt saistītos grozījumus likumā "Par kompensāciju par saimnieciskās darbības
+  ierobežojumiem aizsargājamās teritorijās", kas papildina kompensāciju veidus ar meža zemes maiņas
+  iespēju. Atbildīgā — Tautsaimniecības, agrārās, vides un reģionālās politikas komisija.
+avoti:
+  - url: https://www.saeima.lv/lv/aktualitates/deputati-turpinas-vertet-aizsargajamo-teritoriju-paplasinasanu-un-kompensaciju-mehanismus/
+    veids: saeima
+solijumi:
+  - id: lpv-kompensacijas-zemes-ipasniekiem-par-ierobezojumiem
+    virziens: par
+    pamatojums: >-
+      Likumprojekts papildina kompensāciju veidus zemes īpašniekiem par saimnieciskās darbības
+      ierobežojumiem aizsargājamās teritorijās ar meža zemes maiņas iespēju.
+  - id: as-dabas-aizliegumi-tikai-ar-kompensacijam
+    virziens: par
+    pamatojums: >-
+      Likumprojekts paplašina kompensāciju veidus par dabas aizsardzības ierobežojumiem (meža zemes maiņa),
+      tieši skarot solīto kompensāciju pieejamību par šiem ierobežojumiem.
+  - id: jv-kompensacijas-lidzdaliba-prognozejami-noteikumi
+    virziens: par
+    pamatojums: >-
+      Likumprojekts papildina kompensāciju veidus par saimnieciskās darbības ierobežojumiem dabas
+      teritorijās ar meža zemes maiņu — daudzveidīgākas kompensācijas.
+piezimes: >-
+  Aktualitāte tieši saka "nolēma"/"pārņems" tikai par likumu "Par īpaši aizsargājamām dabas teritorijām"
+  un Jūras vides aizsardzības un pārvaldības likumu; par kompensāciju likumu — tikai, ka deputāti
+  "turpinās skatīt" saistītos grozījumus. Tāpēc Statusa maiņa (lpv-kompensacijas-zemes-ipasniekiem-par-ierobezojumiem
+  → Procesā) nav pievienota, kamēr nav apstiprināts 15. Saeimas lēmums šo likumprojektu turpināt.
+  Likumprojekta numurs aktualitātē nav minēts, LIVS nav atvērts.
+jautajums: "Vai 15. Saeima 10.12.2026 nolēma turpināt arī kompensāciju likuma grozījumus? Aktualitātē tikai \"turpinās skatīt\" — ja apstiprināts (LIVS vai balsojums), pievienot lpv-kompensacijas-zemes-ipasniekiem-par-ierobezojumiem Statusa maiņu → Procesā. Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-10 \"Par kompensāciju par saimnieciskās darbības ierobežojumiem\")"
