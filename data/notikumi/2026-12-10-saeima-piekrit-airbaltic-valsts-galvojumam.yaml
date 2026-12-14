@@ -1,0 +1,38 @@
+id: 2026-12-10-saeima-piekrit-airbaltic-valsts-galvojumam
+datums: 2026-12-10
+nosaukums: Saeima piekrīt valsts galvojumam 175 milj. eiro apmērā par airBaltic saistībām
+apraksts: >-
+  Saeima 10.12.2026 pieņēma lēmumu "Par Saeimas piekrišanu valsts galvojuma sniegšanai par "Air
+  Baltic Corporation AS" saistībām": finanšu ministrs var sniegt valsts galvojumu 175 000 000 eiro
+  apmērā par airBaltic saistībām, lai izpildītu parādnieka darbības finansējuma otrās daļas
+  izmaksas nosacījumus restrukturizācijas procesā. Galvojums sedz otrās daļas pamatsummu
+  125 000 000 eiro un 50 000 000 eiro daļu, kas saistīta ar aizdevēju minimālo ienesīgumu par 1. un
+  2. tranšu. Pamats — "Air Baltic Corporation AS" finanšu stabilizācijas pasākumu likuma 5.1 pants un
+  Ministru kabineta 08.12.2026 lēmums; galvojumu sniedz saskaņā ar Eiropas Komisijas 01.12.2026
+  lēmumu (lieta SA.125281) un galvojuma līguma projektu. Lēmumu parakstījis Saeimas priekšsēdētājs
+  E. Smiltēns 10.12.2026; publicēts Latvijas Vēstnesī 11.12.2026 (Nr. 239).
+avoti:
+  - url: https://www.vestnesis.lv/op/2026/239.5
+    veids: vestnesis
+  - url: https://www.lsm.lv/raksts/zinas/ekonomika/10.12.2026-saeimas-galavards-airbaltic-sanems-valsts-galvojumu-lidz-175-miljoniem-eiro.a675512/
+    veids: zinas
+solijumi:
+  - id: sv-airbaltic-finansesanas-partrauksana
+    virziens: pret
+    pamatojums: >-
+      Saeima galīgi piekrīt valsts galvojumam 175 milj. eiro apmērā par airBaltic saistībām — jaunam
+      valsts atbalstam uzņēmumam, nevis valsts finansējuma pārtraukšanai.
+piezimes: >-
+  Avots — Saeimas paziņojums Latvijas Vēstnesī (OP 2026/239.5). Šis ir atsevišķais Saeimas lēmums,
+  ko kā galvojuma nosacījumu paredz 26.11.2026 pieņemtie grozījumi airBaltic finanšu stabilizācijas
+  pasākumu likumā (Notikums 2026-11-26-saeima-airbaltic-galvojuma-grozijumi); lēmums atsaucas uz
+  likuma 5.1 pantu. Saistīts arī ar MK 24.11.2026 konceptuālo atbalstu. MK 08.12.2026 lēmums un EK 01.12.2026 lēmums
+  (SA.125281) minēti Saeimas lēmumā, bet nav atsevišķi Notikumi. Statuss nemainās: Saeimas
+  piekrišana atļauj, bet neliek finanšu ministram sniegt galvojumu (galvojuma līgums vēl jānoslēdz);
+  galvojums ir iespējamas valsts saistības par privāto aizdevēju finansējumu, nevis tiešs budžeta
+  maksājums; un lēmums neattiecas uz visu sasaukumu — valsts finansējuma pārtraukšana nākotnē nav
+  padarīta nereāla. Tāpēc nav skaidrs, vai tas ir "pieņemts pretējs lēmums" Nav izpildīts standartā
+  (vertesana.md); lemj redaktors. Saeimas preses relīze nav atrasta. Norāde uz faktu — LSM ziņa
+  (tikai saite).
+jautajums: >-
+  Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-10 "Air Baltic")
