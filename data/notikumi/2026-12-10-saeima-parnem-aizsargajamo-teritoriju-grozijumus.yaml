@@ -1,0 +1,37 @@
+id: 2026-12-10-saeima-parnem-aizsargajamo-teritoriju-grozijumus
+datums: 2026-12-10
+nosaukums: 15. Saeima turpina izskatīt grozījumus likumā "Par īpaši aizsargājamām dabas teritorijām" (Natura 2000 paplašināšana)
+apraksts: >-
+  Saeima 2026. gada 10. decembrī nolēma pārņemt iepriekšējā sasaukumā neizskatītos grozījumus likumā
+  "Par īpaši aizsargājamām dabas teritorijām", kas paplašina Natura 2000 tīklu un nosaka vairākas
+  jaunas aizsargājamas teritorijas. Grozījumi nepieciešami, lai novērstu Eiropas Komisijas pret Latviju
+  ierosināto pārkāpuma procedūru par atsevišķu biotopu (arī veco mežu un zālāju) un sugu nepietiekamu
+  aizsardzību. Atbildīgā — Tautsaimniecības, agrārās, vides un reģionālās politikas komisija;
+  pārņemtais likumprojekts uzskatāms par pieņemtu 1. lasījumā.
+avoti:
+  - url: https://www.saeima.lv/lv/aktualitates/deputati-turpinas-vertet-aizsargajamo-teritoriju-paplasinasanu-un-kompensaciju-mehanismus/
+    veids: saeima
+solijumi:
+  - id: pro-stingri-aizsargata-teritorija-10-procenti
+    virziens: par
+    pamatojums: >-
+      15. Saeima turpina likumprojektu, kas nosaka vairākas jaunas aizsargājamas teritorijas un
+      paplašina Natura 2000 tīklu, — solis ceļā uz lielāku aizsargātās teritorijas īpatsvaru.
+  - id: pro-mezu-stingra-aizsardziba-17-procenti
+    virziens: par
+    pamatojums: >-
+      Turpinātais likumprojekts paplašina aizsargājamo teritoriju tīklu, lai novērstu veco mežu un citu
+      biotopu nepietiekamu aizsardzību, — solis ceļā uz vecu un bioloģiski vērtīgu mežu aizsardzības palielināšanu.
+  - id: jv-dabas-kapitals-30-procenti-teritorijas
+    virziens: par
+    pamatojums: >-
+      15. Saeima turpina likumprojektu, kas nosaka vairākas jaunas aizsargājamas teritorijas un
+      paplašina Natura 2000 tīklu, — solis ceļā uz saudzētās un aizsargātās valsts teritorijas daļas palielināšanu.
+piezimes: >-
+  Lēmums turpināt 14. Saeimas likumprojektu (Kārtības ruļļa 39. p.) dod Procesā (vertesana.md).
+  Likumprojekta numurs aktualitātē nav minēts, LIVS nav atvērts. Aktualitāte nenosaka jauno teritoriju
+  skaitu, platību un aizsardzības režīmu (vai tās ir stingri aizsargātas) — tas būs jāvērtē Izpildīts /
+  Daļēji izpildīts posmā pēc pieņemtā likuma teksta. Tajā pašā sēdē pārņemti arī Jūras vides aizsardzības
+  un pārvaldības likuma grozījumi (atsevišķs fakts, Solījums ar tiešu ietekmi nav atrasts); par saistītajiem
+  kompensāciju likuma grozījumiem — atsevišķs Notikums.
+jautajums: "Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-10 \"Par īpaši aizsargājamām dabas teritorijām\")"
