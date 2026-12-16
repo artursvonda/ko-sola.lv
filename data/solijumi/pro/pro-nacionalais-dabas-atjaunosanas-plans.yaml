@@ -18,3 +18,13 @@ avoti:
 nesakritiba: ""
 piezimes: 'Viens Solījums: CVK regulas īstenošana notiek caur plānu ("-ot" daļa nosauc to pašu iznākumu), paplašinātā — tas pats plāns ar tā mērķiem (skaidrojums, nemaina iznākumu, §4). Konkrēti mērķi (30% biotopu atjaunošana, upju tecējums) — atsevišķi Solījumi. Ekstraktors nezina plāna pašreizējo izstrādes stadiju. Iestāde: dabas aizsardzība — VARAM (nav pārbaudīts; iespējams, KEM).'
 jautajums: ""
+statusa_mainas:
+  - datums: 2026-12-15
+    statuss: procesa
+    notikumi: [2026-12-15-mk-nacionalais-dabas-atjaunosanas-plans]
+    pamatojums: >-
+      MK 15.12.2026 apstiprināja VARAM informatīvo ziņojumu "Par Nacionālo dabas atjaunošanas plānu"
+      ES Dabas atjaunošanas regulas īstenošanai — datēts formāls solis ceļā uz iznākumu (vertesana.md,
+      Procesā). Ne Izpildīts: plānu vēl iesniegs Eiropas Komisijai, pēc tās izvērtējuma to var precizēt
+      un apstiprināt galīgajā redakcijā, un plāna ieviešana (CVK: "izstrādājot un ieviešot") vēl nav
+      notikusi.
