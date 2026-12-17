@@ -15,3 +15,13 @@ avoti:
 nesakritiba: ""
 piezimes: "Tikai paplašinātā programma. Pārbaudāms: finansēšanas pieeja ieviesta visās valsts augstskolās vai nē. IZM."
 jautajums: ""
+statusa_mainas:
+  - datums: 2026-12-15
+    statuss: procesa
+    notikumi: [2026-12-15-mk-augstskolu-institucionala-finansesana]
+    pamatojums: >-
+      MK 15.12.2026 pieņemtie noteikumi par valsts augstskolu un koledžu finansēšanas kārtību
+      (daudzgadu līgumi ar izmērāmiem rādītājiem, bloka dotācija, snieguma finansējums) ir datēts
+      formāls solis ceļā uz iznākumu (vertesana.md, Procesā). Izpildīts / Daļēji izpildīts nav
+      piešķirts: noteikumi vēl nav izsludināti (spēkā no 31.12.2026), sākumā saglabā 2026. gada
+      finansējuma proporcijas, un rezultātos balstīta pārdale plānota tikai no 2031. gada.
