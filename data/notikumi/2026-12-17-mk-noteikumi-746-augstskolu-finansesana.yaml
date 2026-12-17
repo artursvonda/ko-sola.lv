@@ -1,0 +1,46 @@
+id: 2026-12-17-mk-noteikumi-746-augstskolu-finansesana
+datums: 2026-12-17
+nosaukums: Publicēti MK noteikumi Nr. 746 par valsts dibināto augstskolu un koledžu finansēšanas kārtību
+apraksts: >-
+  Ministru kabineta 2026. gada 15. decembra noteikumi Nr. 746 (prot. Nr. 68 48. §) nosaka kārtību,
+  kādā valsts dibinātajām augstskolām un koledžām piešķir finansējumu studiju nodrošināšanai un
+  snieguma finansējumu, kā arī nosaka valsts pasūtījumu (sagatavojamo speciālistu skaitu un citus
+  uzdevumus). Valsts pasūtījumu IZM kopā ar nozaru ministrijām sagatavo reizi četros gados; līgumos
+  ar augstskolām ietver sasniedzamos rādītājus (speciālisti prioritārajās jomās, doktorantu skaits,
+  projektu finansējums, absolventi kvalificētos amatos — ISCO 0–3 grupas). Studiju finansējumu
+  sadala proporcionāli 2026. gada bāzes un mērķfinansējumam; snieguma finansējumu — pēc formulas
+  (pētniecības personāls un studējošie, piešķirtie doktora grādi, starptautisko projektu un līgumu
+  finansējums, radošie projekti, absolventu nodarbinātība). Noteikumi neattiecas uz Iekšlietu
+  ministrijas sistēmas koledžām. Publicēti "Latvijas Vēstnesī" 17.12.2026 (Nr. 243); stājas spēkā
+  31.12.2026, III nodaļa (snieguma finansējums) — 01.01.2027, absolventu nodarbinātības rādītāji
+  (9.4. un 10.2. punkts) — 15.11.2030. Valsts pasūtījums periodam līdz 31.12.2030 jānosaka līdz
+  01.04.2027.
+avoti:
+  - url: https://www.vestnesis.lv/op/2026/243.16
+    veids: vestnesis
+solijumi:
+  - id: jv-augstskolu-finansesana-pec-kvalitates
+    virziens: par
+    pamatojums: >-
+      Izsludinātie noteikumi visām valsts dibinātajām augstskolām nosaka līgumus ar sasniedzamiem
+      rādītājiem un snieguma finansējumu pēc rezultātu formulas, kas tuvina solīto uz rezultātiem
+      orientēto finansēšanas pieeju; studiju finansējums gan joprojām sadalīts pēc 2026. gada
+      proporcijām.
+piezimes: >-
+  Notikuma datums — publicēšana "Latvijas Vēstnesī" (17.12.2026), kā citiem MK noteikumu
+  Notikumiem; noteikumus pieņēma 15.12.2026 — to apraksta atvērtais PR #167
+  (2026-12-15-mk-augstskolu-institucionala-finansesana), kas šajā zarā nav. Abi PR pievieno Statusa
+  maiņu tam pašam Solījumam: ja vispirms merge #167, šīs Statusa maiņas `statuss` jāmaina (vai
+  ieraksts jāizņem), jo Procesā → Procesā CI neatļauj. Fakti pēc Vēstneša teksta; snieguma
+  finansējuma formula lapā ir attēls, tās svari nav pārbaudīti. Noteikumos nav vārda "kvalitāte";
+  snieguma finansējuma kopsumma un tā attiecība pret studiju finansējumu nav noteikta (gadskārtējā
+  budžetā). 22. punkts uz RSU un LU "Iekšējās drošības akadēmijas" konsorcija finansējumu līdz
+  31.12.2027 attiecina MK 2006. gada noteikumus Nr. 994.
+jautajums: >-
+  Vai izsludinātie noteikumi Nr. 746 (spēkā no 31.12.2026, snieguma finansējums no 01.01.2027) ir
+  solītā iznākuma ("kvalitātes kritērijos un uz rezultātiem orientēta finansēšanas pieeja visās
+  valsts augstskolās") Izpildīts vai Daļēji izpildīts? Pret pilnu izpildi: studiju finansējums
+  sadalīts proporcionāli 2026. gada finansējumam, absolventu nodarbinātības rādītāji stājas spēkā tikai
+  15.11.2030, "kvalitātes kritēriji" tekstā nav nosaukti, snieguma finansējums pastāvēja arī
+  iepriekšējā kārtībā (MK relīze, PR #167). Melnrakstā — Procesā; redaktoram jāizlemj Statuss un
+  jāsaskaņo ar #167.

@@ -15,3 +15,14 @@ avoti:
 nesakritiba: ""
 piezimes: "Tikai paplašinātā programma. Pārbaudāms: finansēšanas pieeja ieviesta visās valsts augstskolās vai nē. IZM."
 jautajums: ""
+statusa_mainas:
+  - datums: 2026-12-17
+    statuss: procesa
+    notikumi: [2026-12-17-mk-noteikumi-746-augstskolu-finansesana]
+    pamatojums: >-
+      MK 15.12.2026 noteikumi Nr. 746, publicēti "Latvijas Vēstnesī" 17.12.2026, visām valsts
+      dibinātajām augstskolām nosaka līgumus ar sasniedzamiem rādītājiem un snieguma finansējumu pēc
+      formulas — vismaz datēts formāls solis ceļā uz iznākumu (vertesana.md, Procesā). Izpildīts /
+      Daļēji izpildīts nav piešķirts, jo nav skaidrs, vai tas ir solītais iznākums pilnā vai daļējā
+      mērā: studiju finansējums sadalīts pēc 2026. gada proporcijām, absolventu nodarbinātības
+      rādītāji spēkā tikai no 15.11.2030 (jautājums redaktoram Notikumā).
