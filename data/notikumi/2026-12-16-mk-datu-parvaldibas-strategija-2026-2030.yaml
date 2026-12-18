@@ -1,0 +1,58 @@
+id: 2026-12-16-mk-datu-parvaldibas-strategija-2026-2030
+datums: 2026-12-16
+nosaukums: MK apstiprina Datu pārvaldības stratēģiju 2026.–2030. gadam (rīkojums Nr. 823)
+apraksts: >-
+  Ministru kabinets 16.12.2026 ar rīkojumu Nr. 823 (prot. Nr. 68, 51. §; "Latvijas Vēstnesis"
+  18.12.2026 Nr. 244) apstiprināja Datu pārvaldības stratēģiju 2026.–2030. gadam. Atbildīgā — VARAM,
+  kas koordinē mērķu ieviešanu un rīcības plānu (3. pielikums); tiešās pārvaldes iestādes katru gadu,
+  sākot no 01.07.2027, ziņo VARAM par uzdevumu izpildi; starpposma ziņojums MK — līdz 31.05.2028, gala
+  ziņojums — līdz 01.07.2031. Uzdevumus finansē no valsts budžeta, ERAF 2021.–2027. gada perioda,
+  Digitālās Eiropas programmas vai citu programmu līdzekļiem. Stratēģijai ir pieci rīcības virzieni
+  (datu pārvaldības stiprināšana valsts pārvaldē, koplietošanas risinājumi, datu analītika un MI,
+  digitālās prasmes, dati sabiedrībai); tā ietver principu "prasīt tikai vienreiz" (Once Only),
+  balstās uz esošo DAGR datu izplatīšanas platformu (vienots piekļuves punkts, arī pašvaldību
+  pieslēgšana), VIRSIS katalogu un atvērto datu portālu, paredz valsts pārvaldes datu modeli un
+  metadatu standartu, nacionāla līmeņa datu kvalitātes, metadatu un mašīnlasāmības prasības un
+  pieprasījumā balstītu datu atvēršanu. Rādītāji 2030. gadam: 60 % institūciju datu pārvaldības
+  kvalitāte atbilst vienotajam ietvaram, 60 % izmanto koplietošanas datu izplatīšanas risinājumus,
+  40 % izmanto datu analītiku vai MI lēmumu pamatošanā, 100 % augstvērtīgo datu kopu pieejamas Datu
+  portālā.
+avoti:
+  - url: https://www.vestnesis.lv/op/2026/244.7
+    veids: vestnesis
+solijumi:
+  - id: pro-vienota-datu-parvaldibas-platforma
+    virziens: par
+    pamatojums: >-
+      Apstiprinātā stratēģija ar rīcības plānu paredz DAGR kā vienotu piekļuves punktu valsts datiem,
+      valsts pārvaldes datu modeli un metadatu standartu, nacionālas datu kvalitātes prasības un
+      savietojamību — tieši solītās platformas standarti; tas ir plānošanas dokuments, iznākums vēl nav
+      sasniegts.
+  - id: pro-automatiska-datu-apmaina
+    virziens: par
+    pamatojums: >-
+      Stratēģija ietver principu "prasīt tikai vienreiz" (informāciju prasa tikai tad, ja tā nav
+      pieejama citos avotos) un paredz iestāžu un pašvaldību pieslēgšanu DAGR datu koplietošanai.
+  - id: pro-atverto-datu-pieejamiba
+    virziens: par
+    pamatojums: >-
+      Rīcības virziens "Dati sabiedrībai" paredz pieprasījumā balstītu datu atvēršanu, Datu portāla
+      pilnveidi un 100 % augstvērtīgo datu kopu pieejamību līdz 2030. gadam.
+  - id: jv-datu-izmantosana-un-digitala-transformacija
+    virziens: par
+    pamatojums: >-
+      Rīcības virziens "Datu analītika un MI" mērķē uz datos balstītu lēmumu pieņemšanu valsts
+      pārvaldē (40 % institūciju līdz 2030), un koplietošanas risinājumu virziens — uz valsts
+      informācijas sistēmu savietojamību.
+piezimes: >-
+  Notikuma datums — MK pieņemšana (16.12.2026); publicēts "Latvijas Vēstnesī" 18.12.2026 (OP 2026/244.7).
+  Stratēģija nebūvē jaunu vienotu platformu, bet pilnveido esošās (DAGR, VIRSIS, data.gov.lv) un
+  izveido Nacionālo datu padomi un Datu laboratoriju. Vēstneša lapa (~195 000 zīmju) lasīta pa daļām
+  ar WebFetch; ietaupījuma summas aprakstā nav ietvertas, jo lapas daļās atrastās summas nebija
+  viennozīmīgi pārbaudāmas.
+jautajums: >-
+  pro-vienota-datu-parvaldibas-platforma (Pārbaudāms, Nav vērtēts): vai MK apstiprināta stratēģija ar
+  rīcības plānu (DAGR kā vienots piekļuves punkts, datu modelis un metadatu standarts līdz 31.12.2028,
+  datu kvalitātes prasības) ir "formāls solis ceļā uz iznākumu" → Procesā? Neskaidrs, vai solītā
+  "vienotā datu pārvaldības platforma" ir DAGR/VIRSIS/data.gov.lv pilnveide (tad DAGR jau eksistēja
+  pirms vēlēšanām) vai jauna platforma, ko stratēģija neparedz. Statuss nav mainīts.
