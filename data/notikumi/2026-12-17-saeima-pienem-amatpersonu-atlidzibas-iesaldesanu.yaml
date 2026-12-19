@@ -1,0 +1,49 @@
+id: 2026-12-17-saeima-pienem-amatpersonu-atlidzibas-iesaldesanu
+datums: 2026-12-17
+nosaukums: Saeima pieņem likumu, kas 2027. gadā saglabā amatpersonu bāzes mēnešalgas 2026. gada līmenī (79/Lp15)
+apraksts: >-
+  15. Saeima 17.12.2026 (rudens sesijas 13. sēdes turpinājumā) steidzamības kārtībā galīgajā
+  (2.) lasījumā pieņēma likumu "Grozījumi Valsts un pašvaldību institūciju amatpersonu un
+  darbinieku atlīdzības likumā" — Budžeta un finanšu (nodokļu) komisijas 09.12.2026 iesniegto
+  likumprojektu 79/Lp15 (79 par, 0 pret, 0 atturas). Ministru kabineta likumprojekts ar to pašu
+  nosaukumu (45/Lp15) tajā pašā sēdē tika noraidīts. Pēc Saeimas paziņojuma likums
+  paredz 2027. gadā mēnešalgu aprēķinam izmantot 2026. gada bāzes mēnešalgas (1237,06 €; finanšu
+  un apdrošināšanas nozarē 2378,59 €; elektronisko sakaru un enerģētikas nozarē 1781,27 €; ostas
+  valdes priekšsēdētājam 1273,38 €), nepieļaujot automātisku pieaugumu bāzes mēnešalgas
+  indeksācijas dēļ; iesaldēšana attiecas arī uz augstākajām valsts amatpersonām, Saeimas un
+  pašvaldību deputātiem. Termiņš, līdz kuram pašvaldībām jānodrošina mēnešalgas ne zemākas par
+  mēnešalgu grupas minimumu, pagarināts līdz 01.01.2031. Likums vēl nav izsludināts.
+avoti:
+  - url: https://www.saeima.lv/lv/aktualitates/saeima-atbalsta-atlidzibas-iesaldesanu-valsts-un-pasvaldibu-sektora/
+    veids: saeima
+  - url: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/7dd4240d-c693-4836-bfa3-928a350b5540/download/15.saeimas-2026.gada-rudens-sesija-13-dkp.xml
+    veids: saeima
+  - url: https://www.lsm.lv/raksts/zinas/ekonomika/17.12.2026-saeima-iesalde-valsts-un-pasvaldibu-darbinieku-bazes-menesalgas.a676568/
+    veids: zinas
+solijumi:
+  - id: lpv-valsts-algu-fonda-iesaldesana-4-gadi
+    virziens: par
+    pamatojums: >-
+      Saeimā pieņemtais likums 2027. gadā aptur bāzes mēnešalgu un no tām atkarīgās atlīdzības
+      pieaugumu — daļējs solis algu fonda iesaldēšanas virzienā (viens gads, tikai bāzes mēnešalgas,
+      nevis viss valsts iestāžu un kapitālsabiedrību algu fonds uz 4 gadiem); likums vēl nav izsludināts.
+piezimes: >-
+  Avoti: Saeimas paziņojums (17.12.2026) un 13. sēdes darba kārtības atvērtie dati — ieraksts
+  DKP_SEQUENCE 00054 (Nr. 65): 79/Lp15, iesniedzēja Budžeta un finanšu (nodokļu) komisija, iesniegts
+  09.12.2026, steidzams, "2.lasījums, steidzams" (datos READING 3, URGENCY True), rezultāts "Likums",
+  balsojums 21:11, 79 par, 0 pret, 0 atturas, reģistrējušies 84. Tā paša faila ieraksts 00002: MK
+  likumprojekts 45/Lp15 — rezultāts "Noraidīts" (17 par, 68 pret, 8 atturas); ieraksts 00003: 79/Lp15
+  — "Pieņemts" (94 par). Saeimas paziņojums min arī grozījumu Publiskas personas kapitāla daļu un
+  kapitālsabiedrību pārvaldības likumā (valdes un padomes locekļu atlīdzība 2027.–2028. gadā 31.12.2026
+  līmenī) — tas ir atsevišķs likums (50/Lp15, ieraksts 00055, balsojums 21:25), nav šī Notikuma daļa.
+  Likuma teksts (LIVS) nav atvērts (robots.txt); saturs pēc Saeimas paziņojuma. Iepriekšējie Notikumi:
+  MK lēmums 01.12.2026 (PR #154) un 45/Lp15 nodošana komisijām 03.12.2026 (PR #156). Izsludināšana —
+  atsevišķs Notikums. LSM ziņa — tikai norāde.
+jautajums: >-
+  Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-17 "79/Lp15), 2.lasījums").
+  Statuss Solījumam lpv-valsts-algu-fonda-iesaldesana-4-gadi nav mainīts: galīgais lasījums bez
+  izsludināšanas Izpildīts/Daļēji izpildīts nedod, un tas pats atvērtais jautājums kā PR #154 un
+  #156 — vai likums, kas iesaldē tikai bāzes mēnešalgas un tikai 2027. gadam (nevis visu valsts
+  iestāžu un kapitālsabiedrību algu fondu uz 4 gadiem), ir pietiekams "formāls solis" Procesā? Ja jā,
+  Procesā noteicošais būtu agrākais Notikums (MK 01.12. vai iesniegšana Saeimā); pēc izsludināšanas
+  jāizvērtē, vai viena gada bāzes mēnešalgu iesaldēšana ir Daļēji izpildīts vai tikai solis.
