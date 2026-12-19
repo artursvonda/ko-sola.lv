@@ -1,0 +1,39 @@
+id: 2026-12-17-saeima-turpina-ostu-likuma-grozijumus
+datums: 2026-12-17
+nosaukums: 15. Saeima turpina izskatīt grozījumus Ostu likumā (109/Lp15)
+apraksts: >-
+  Saeima 2026. gada 17. decembrī nolēma turpināt izskatīt iepriekšējā sasaukumā nepabeigtos grozījumus
+  Ostu likumā (15. Saeimā 109/Lp15; 14. Saeimā 1581/Lp14; Kārtības ruļļa 39. p. kārtībā, iesniedzējs —
+  Ministru kabinets; atbildīgā — Tautsaimniecības, agrārās, vides un reģionālās politikas komisija).
+  Pēc Saeimas paziņojuma grozījumi paredz precizēt ostu pārvalžu funkcijas, ostu padomju locekļus un
+  pārvaldniekus izraudzīties atklātā konkursā ar kvalifikācijas un reputācijas prasībām, ostas padomē
+  sešus locekļus (trīs ieceļ Ministru kabinets, trīs — attiecīgā pašvaldība), ierobežot ostas zemes un
+  īpašumu nomas, apbūves tiesību un servitūtu termiņus (70 gadi; 99 gadi servitūtiem, ja plānotās
+  investīcijas pārsniedz 90 miljonus eiro), pilnveidot Latvijas Ostu, tranzīta un loģistikas padomes
+  darbību, precizēt mazo ostu pārvaldību un noteikt pārejas noteikumus. Pārņemtais likumprojekts
+  uzskatāms par pieņemtu 1. lasījumā.
+avoti:
+  - url: https://www.saeima.lv/lv/aktualitates/parlamentariesi-turpinas-skatit-grozijumus-ostu-likuma/
+    veids: saeima
+  - url: https://www.saeima.lv/lv/aktualitates/tautsaimniecibas-komisija-aicinas-saeimu-parnemt-iepriekseja-sasaukuma-neizskatitos-grozijumus-ostu-likuma/
+    veids: saeima
+  - url: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/7dd4240d-c693-4836-bfa3-928a350b5540/download/15.saeimas-2026.gada-rudens-sesija-13-dkp.xml
+    veids: saeima
+  - url: https://titania.saeima.lv/LIVS14/saeimalivs14.nsf/webSasaiste?OpenView&restricttocategory=1581/Lp14
+    veids: saeima
+  - url: https://www.lsm.lv/raksts/zinas/ekonomika/17.12.2026-saeima-turpinas-vetit-iepriekseja-sasaukuma-iesakto-ostu-reformu.a676735/
+    veids: zinas
+solijumi:
+  - id: jv-ostu-parvaldibas-modelis
+    virziens: par
+    pamatojums: >-
+      15. Saeima turpina likumprojektu, kas maina ostu pārvaldību (ostu padome ar trīs valsts un trīs
+      pašvaldības ieceltiem locekļiem, padomes locekļu un pārvaldnieku atklāts konkurss, nomas un apbūves
+      termiņu regulējums), — solis ceļā uz jaunu ostu pārvaldības modeli.
+piezimes: >-
+  Lēmums turpināt 14. Saeimas likumprojektu (Kārtības ruļļa 39. p.) dod Procesā (vertesana.md).
+  15. Saeimas numurs 109/Lp15 un iesniedzējs (Ministru kabinets, iesniegts 11.12.2026) pēc 13. sēdes darba
+  kārtības atvērtajiem datiem (seq 00069, sēdes turpinājums 17.12.2026); 14. Saeimas numurs 1581/Lp14 pēc
+  Saeimas aktualitātes saites uz 14. Saeimas LIVS (LIVS nav atvērts). Komisija lēmumu rosināt pārņemšanu
+  pieņēma 16.12.2026.
+jautajums: "Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-17 \"Grozījumi Ostu likumā\")"
