@@ -1,0 +1,39 @@
+id: 2026-12-17-saeima-degvielas-drosibas-rezervju-maksas-apturesana
+datums: 2026-12-17
+nosaukums: Saeima galīgajā lasījumā pagarina drošības rezervju pakalpojuma maksas apturēšanu degvielai līdz 01.03.2027
+apraksts: >-
+  Saeima 17.12.2026 steidzamā kārtā otrajā, galīgajā lasījumā pieņēma likumu "Grozījums
+  Enerģētikas likumā" (112/Lp15), ko 16.12.2026 iesniedza Budžeta un finanšu (nodokļu) komisija
+  (1. lasījums: 94 par, 0 pret, 0 atturas; 2. lasījums, steidzams: 95 par, 0 pret, 0 atturas).
+  Grozījums par diviem mēnešiem — līdz 01.03.2027 — pagarina drošības rezervju pakalpojuma maksas
+  piemērošanas apturēšanu degvielai, kas citādi beigtos 2026. gada beigās. Saeimas relīze to pamato
+  ar mērķi mazināt degvielas cenu pieaugumu, jo maksa ietilpst degvielas gala cenā, bet degvielas
+  akcīzes nodokļa samazinājums beidzas 2027. gada sākumā. Likums vēl nav izsludināts.
+avoti:
+  - url: https://www.saeima.lv/lv/aktualitates/saeima-pagarina-atbalstu-degvielas-cenu-pieauguma-mazinasanai/
+    veids: saeima
+  - url: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/7dd4240d-c693-4836-bfa3-928a350b5540/download/15.saeimas-2026.gada-rudens-sesija-13-dkp.xml
+    veids: saeima
+solijumi:
+  - id: lpv-degvielas-cenu-stabilizesanas-mehanismi
+    virziens: par
+    pamatojums: >-
+      Likums tieši samazina degvielas gala cenu, līdz 01.03.2027 turpinot neiekļaut tajā drošības
+      rezervju pakalpojuma maksu ar mērķi mazināt degvielas cenu pieaugumu — tas ir pagaidu
+      cenu stabilizēšanas pasākums, nevis pastāvīgs mehānisms, un tā ietekme uz cenu salīdzinājumā
+      ar Lietuvu oficiālajā avotā nav novērtēta.
+piezimes: >-
+  Darba kārtības dati (13. sēde, turpinājums 17.12.2026): seq 00050 — 1. lasījums 13:48–13:50,
+  94/0/0 (steidzamība 00050.0000.901: 87/1/1); seq 00051 — "2.lasījums, steidzams", rezultāts
+  "Likums", 95/0/0. Kad maksas apturēšana sākās, relīzē nav norādīts; iepriekšējas apturēšanas
+  Notikuma repo nav (pārbaudīts main un notikums/* zaros). Neiekļauti: sv-degvielas-nodokli-lidz-bazes-cenai
+  (drošības rezervju maksa nav nodoklis, un pagaidu apturēšana neievieš nodokļu piemērošanu tikai līdz
+  bāzes cenai); lpv-elastiga-akcizes-pieeja-krizes (likums akcīzes nodokli nemaina — relīze min, ka
+  akcīzes samazinājums beidzas).
+jautajums: >-
+  Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-17 "112/Lp15), 2.lasījums").
+  Redaktoram: vai līdz 01.03.2027 pagarināta pagaidu maksas apturēšana ir "degvielas cenu
+  stabilizēšanas mehānisms" lpv-degvielas-cenu-stabilizesanas-mehanismi izpratnē (un pēc izsludināšanas
+  dod Procesā vai Daļēji izpildīts), vai tikai īslaicīgs atbalsts, kas Statusu neietekmē? Statuss
+  nav mainīts (Nav vērtēts): likums vēl nav izsludināts, un vērtēšanas mērs (degviela Latvijā nav
+  dārgāka nekā Lietuvā) nav pārbaudīts.
