@@ -1,0 +1,38 @@
+id: 2026-12-17-saeima-turpina-azartspelu-likuma-grozijumus
+datums: 2026-12-17
+nosaukums: 15. Saeima turpina izskatīt grozījumus Azartspēļu un izložu likumā (73/Lp15)
+apraksts: >-
+  Saeima 2026. gada 17. decembrī nolēma turpināt izskatīt iepriekšējā sasaukumā nepabeigtos grozījumus
+  Azartspēļu un izložu likumā (15. Saeimā 73/Lp15; 14. Saeimā 705/Lp14; Kārtības ruļļa 39. p. kārtībā;
+  atbildīgā — Budžeta un finanšu (nodokļu) komisija). Pēc Saeimas paziņojuma grozījumi paredz paaugstināt
+  minimālo vecumu dalībai azartspēlēs no 18 uz 21 gadu (izlozēs — saglabāt 18), noteikt obligātu visu
+  apmeklētāju reģistrāciju un personalizētas viedkartes vai citu spēlētāju identifikāciju, paplašināt
+  pašatteikšanās reģistru, ļaujot liegt sev piedalīties azartspēlēs arī citās ES dalībvalstīs, ar kurām
+  Latvijai ir informācijas apmaiņas līgumi, un uzlikt azartspēļu organizētājiem pienākumu ieviest risku
+  uzraudzības sistēmas spēlētāju ar paaugstinātu atkarības risku identificēšanai un, ja nepieciešams,
+  dalības ierobežošanai. Pārņemtais likumprojekts uzskatāms par pieņemtu 1. lasījumā.
+avoti:
+  - url: https://www.saeima.lv/lv/aktualitates/saeima-turpinas-darbu-pie-stingrakiem-azartspelu-ierobezojumiem/
+    veids: saeima
+  - url: https://www.saeima.lv/lv/aktualitates/budzeta-komisija-rosina-turpinat-darbu-pie-stingrakiem-azartspelu-ierobezojumiem/
+    veids: saeima
+  - url: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/7dd4240d-c693-4836-bfa3-928a350b5540/download/15.saeimas-2026.gada-rudens-sesija-13-dkp.xml
+    veids: saeima
+  - url: https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/webSasaiste?OpenView&restricttocategory=73/Lp15
+    veids: saeima
+  - url: https://titania.saeima.lv/LIVS14/saeimalivs14.nsf/webSasaiste?OpenView&restricttocategory=705/lp14
+    veids: saeima
+solijumi:
+  - id: pro-spelu-zalu-ierobezosana
+    virziens: par
+    pamatojums: >-
+      15. Saeima turpina likumprojektu, kas tieši stingrina piekļuvi azartspēlēm (vecuma slieksnis 21 gads,
+      obligāta apmeklētāju reģistrācija un spēlētāju identifikācija, organizētāju pienākums uzraudzīt un
+      ierobežot riska spēlētājus), — solis ceļā uz stingrākiem spēļu zāļu un azartspēļu ierobežojumiem.
+piezimes: >-
+  Lēmums turpināt 14. Saeimas likumprojektu (Kārtības ruļļa 39. p.) dod Procesā (vertesana.md).
+  15. Saeimas numurs 73/Lp15 un atbildīgā komisija pēc 13. sēdes darba kārtības atvērtajiem datiem
+  (seq 00065, sēdes turpinājums 17.12.2026) un Saeimas aktualitātes saites; 14. Saeimas numurs 705/Lp14
+  pēc Budžeta komisijas 08.12.2026 aktualitātes saites uz 14. Saeimas LIVS (LIVS nav atvērts). Saeimas
+  paziņojumos nav minēti reklāmas ierobežojumi, tāpēc pro-azartspelu-kreditu-reklama-sporta nav iekļauts.
+jautajums: "Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-17 \"Grozījumi Azartspēļu un izložu likumā\")"
