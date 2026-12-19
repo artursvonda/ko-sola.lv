@@ -1,0 +1,45 @@
+id: 2026-12-17-saeima-turpina-darba-likuma-grozijumus
+datums: 2026-12-17
+nosaukums: 15. Saeima turpina izskatīt grozījumus Darba likumā (77/Lp15)
+apraksts: >-
+  Saeima 2026. gada 17. decembrī nolēma turpināt izskatīt iepriekšējā sasaukumā nepabeigtos grozījumus
+  Darba likumā (15. Saeimā 77/Lp15; 14. Saeimā 1022/Lp14; Kārtības ruļļa 39. p. kārtībā, ierosinātāja un
+  atbildīgā — Sociālo un darba lietu komisija). Pēc Saeimas paziņojuma grozījumi paredz noteikt darba
+  devēju pienākumus, ja darba vietās izmanto augsta riska mākslīgā intelekta sistēmas, pilnveidot
+  darbinieku pārstāvības un koplīgumu regulējumu, ieviest iespēju vienoties par četru dienu darba nedēļu,
+  saglabājot 40 stundu darba laiku, attiecināt iespēju koplīgumā noteikt virsstundu apmaksas nosacījumus
+  uz jebkura līmeņa koplīgumiem (ne tikai vispārsaistošām ģenerālvienošanām), mainīt dīkstāves
+  regulējumu un paredzēt papildu aizsardzību darbiniekiem, tostarp darba samaksas kavējuma gadījumā un
+  kopjot smagi slimu bērnu. Pārņemtais likumprojekts uzskatāms par pieņemtu 1. lasījumā.
+avoti:
+  - url: https://www.saeima.lv/lv/aktualitates/saeima-lemj-turpinat-darbu-pie-grozijumiem-darba-likuma/
+    veids: saeima
+  - url: https://www.saeima.lv/lv/aktualitates/socialo-un-darba-lietu-komisija-rosina-turpinat-darbu-pie-grozijumiem-darba-likuma/
+    veids: saeima
+  - url: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/7dd4240d-c693-4836-bfa3-928a350b5540/download/15.saeimas-2026.gada-rudens-sesija-13-dkp.xml
+    veids: saeima
+  - url: https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/webSasaiste?OpenView&restricttocategory=77/Lp15
+    veids: saeima
+  - url: https://www.lsm.lv/raksts/zinas/ekonomika/17.12.2026-saeima-parnem-pretrunigi-vertetos-grozijumus-darba-likuma-saistiba-ar-virsstundam.a676737/
+    veids: zinas
+solijumi:
+  - id: pro-darba-tiesibu-izmainas-ar-lbas
+    virziens: par
+    pamatojums: >-
+      15. Saeima turpina likumprojektu, kas maina darbinieku tiesību regulējumu — tostarp paredz papildu
+      aizsardzību darbiniekiem (darba samaksas kavējums, smagi slima bērna kopšana) un darba devēju
+      pienākumus, izmantojot augsta riska mākslīgā intelekta sistēmas, — solis ceļā uz izmaiņām darbinieku
+      tiesību regulējumā.
+piezimes: >-
+  Lēmums turpināt 14. Saeimas likumprojektu (Kārtības ruļļa 39. p.) dod Procesā (vertesana.md), bet
+  vienīgais iekļautais Solījums ir Nepārbaudāms — Statusa maiņas nav. 15. Saeimas numurs 77/Lp15,
+  ierosinātāja (Sociālo un darba lietu komisija, iesniegts 08.12.2026), rezultāts "Pieņemts" un ziņotājs
+  (A. Skride) pēc 13. sēdes darba kārtības atvērtajiem datiem (seq 00076, sēdes turpinājums 17.12.2026);
+  14. Saeimas numurs 1022/Lp14 pēc komisijas 08.12.2026 aktualitātes saites uz 14. Saeimas LIVS (LIVS nav
+  atvērts). Saeimas paziņojumi nenosaka, vai virsstundu piemaksas minimālais apmērs mainās.
+jautajums: >-
+  Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-17 "Grozījumi Darba likumā").
+  Virziens pro-darba-tiesibu-izmainas-ar-lbas: likumprojekts ir jaukts — Saeimas paziņojumi apraksta
+  papildu darbinieku aizsardzību, bet arī paplašina koplīgumu iespējas noteikt virsstundu apmaksas
+  nosacījumus un maina dīkstāves regulējumu, nenosakot, vai tas darbiniekiem labvēlīgāk; vai "progresīvas
+  izmaiņas" virziens ir "par" (vai Solījumu neiekļaut)?
