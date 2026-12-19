@@ -1,0 +1,58 @@
+id: 2026-12-17-saeima-drn-neapstradatas-koksnes-likme
+datums: 2026-12-17
+nosaukums: Saeima pieņem DRN grozījumus — neapstrādātai koksnei, ko realizē ārpus ES un EEZ, 5 €/m³ (5/Lp15)
+apraksts: >-
+  15. Saeima 17.12.2026 (rudens sesijas 13. sēdes turpinājumā) steidzamības kārtībā galīgajā
+  (2.) lasījumā pieņēma likumu "Grozījumi Dabas resursu nodokļa likumā" — Budžeta un finanšu
+  (nodokļu) komisijas 10.11.2026 iesniegto likumprojektu 5/Lp15 (59 par, 18 pret, 0 atturas).
+  Pēc Saeimas paziņojuma likums nosaka dabas resursu nodokli 5 € par kubikmetru neapstrādātas
+  koksnes, ko komersanti realizē ārpus Eiropas Savienības un Eiropas Ekonomikas zonas, un atsakās
+  no atsevišķas neapstrādātas koksnes apsaimniekošanas sistēmas. Iepriekš (14. Saeimas 04.12.2025
+  likums) šim nodokļa objektam bija noteikta likme 75 €/m³ no 2027. gada un 115 €/m³ no 2028. gada.
+  Likums arī precizē DRN plastmasu saturošiem zvejas rīkiem (tikai plastmasas svars),
+  vienreizlietojamām plastmasas glāzēm, baterijām (t. sk. stacionārām enerģijas uzkrāšanas
+  sistēmām), e-smēķēšanas ierīču depozīta atbrīvojumu (no 01.04.2027), papildina videi kaitīgo
+  preču sarakstu ar degvielas filtriem un vienkāršo uzskaiti smilts un smilts–grants ieguvējiem.
+  Stājas spēkā 01.01.2027. Likums vēl nav izsludināts.
+avoti:
+  - url: https://www.saeima.lv/lv/aktualitates/saeima-atbalsta-izmainas-dabas-resursu-nodokla-piemerosana-zvejas-rikiem-baterijam-un-neapstradatai-koksnei/
+    veids: saeima
+  - url: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/7dd4240d-c693-4836-bfa3-928a350b5540/download/15.saeimas-2026.gada-rudens-sesija-13-dkp.xml
+    veids: saeima
+  - url: https://www.saeima.lv/lv/aktualitates/budzeta-komisija-atbalsta-izmainas-dabas-resursu-nodokla-piemerosana-zvejas-rikiem-baterijam-un-neapstradatai-koksnei/
+    veids: saeima
+  - url: https://www.vestnesis.lv/op/2025/244.7
+    veids: vestnesis
+  - url: https://www.lsm.lv/raksts/zinas/ekonomika/17.12.2026-neapstradatas-koksnes-eksportam-arpus-es-piemeros-15-reizu-zemaku-nodokli.a676572/
+    veids: zinas
+solijumi:
+  - id: pro-eksporta-nodoklis-neapstradatai-koksnei
+    virziens: pret
+    pamatojums: >-
+      Nodoklis neapstrādātai koksnei, ko realizē ārpus ES un EEZ, paliek, bet tā likme pirms
+      piemērošanas sākuma samazināta no 75 €/m³ (2027) un 115 €/m³ (2028) uz 5 €/m³ — solītā
+      nodokļa iznākums tiek būtiski vājināts.
+piezimes: >-
+  Avoti: Saeimas paziņojums (17.12.2026) un 13. sēdes darba kārtības atvērtie dati — ieraksts
+  DKP_SEQUENCE 00056 (Nr. 67): 5/Lp15, iesniedzēja Budžeta un finanšu (nodokļu) komisija, iesniegts
+  10.11.2026, steidzams, "2.lasījums, steidzams" (datos READING 3, URGENCY True), 47 priekšlikumi,
+  rezultāts "Likums", balsojums 22:35, 59 par, 18 pret, 0 atturas, reģistrējušies 88. Komisija
+  5 €/m³ likmi galīgajam lasījumam atbalstīja 15.12.2026 (Saeimas paziņojums); 17.12. paziņojums
+  apstiprina, ka pieņemtajā likumā likme ir 5 €/m³. Likuma teksts (LIVS) nav atvērts (robots.txt);
+  saturs pēc Saeimas paziņojumiem. Iepriekšējā likme — 14. Saeimas 04.12.2025 likums "Grozījumi Dabas
+  resursu nodokļa likumā" (Latvijas Vēstnesis, 18.12.2025, Nr. 244, OP 2025/244.7): DRN
+  nepārstrādātai un ārpus ES un EEZ komerciālos nolūkos realizētai koksnei 75 €/m³ no 01.01.2027 un
+  115 €/m³ no 01.01.2028 — t. i., solītais nodoklis tika ieviests jau pirms vēlēšanām (vertesana.md
+  "Iznākums sasniegts jau pirms vēlēšanām"; konteksta Notikums par 04.12.2025 likumu šeit nav
+  izveidots). Izsludināšana — atsevišķs Notikums. LSM ziņa — tikai norāde.
+jautajums: >-
+  Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-17 "5/Lp15), 2.lasījums").
+  Statuss Solījumam pro-eksporta-nodoklis-neapstradatai-koksnei nav mainīts (paliek Nav vērtēts):
+  nodoklis ieviests jau pirms vēlēšanām (likums 04.12.2025, LV 2025/244.7), un šis Notikums to neatceļ,
+  bet samazina likmi ~15 reizes pirms piemērošanas sākuma; galīgais lasījums bez izsludināšanas
+  Statusu nedod. Redaktoram jāizlemj: (1) vai pēc izsludināšanas Solījums ar 5 €/m³ likmi joprojām
+  uzskatāms par sasniegtu pirms vēlēšanām (Nav vērtēts), vai Notikums "pret" pamato Daļēji izpildīts /
+  Nav izpildīts (Solījumā likme nav noteikta); (2) vai DRN par koksni, ko realizē ārpus ES un EEZ,
+  atbilst solītajam "eksporta nodoklim" (eksports ES iekšienē netiek aplikts; "zemas pievienotās
+  vērtības koksne" avotā nav definēta un šis nodoklis uz to neattiecas); (3) vai pievienot konteksta
+  Notikumu par 04.12.2025 likumu.
