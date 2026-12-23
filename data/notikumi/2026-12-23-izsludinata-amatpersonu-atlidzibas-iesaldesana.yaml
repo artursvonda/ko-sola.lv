@@ -1,0 +1,45 @@
+id: 2026-12-23-izsludinata-amatpersonu-atlidzibas-iesaldesana
+datums: 2026-12-23
+nosaukums: Izsludināts likums, kas 2027. gadā saglabā amatpersonu bāzes mēnešalgas 2026. gada līmenī (79/Lp15)
+apraksts: >-
+  Valsts prezidents 23.12.2026 izsludināja Saeimas 17.12.2026 pieņemto likumu "Grozījumi Valsts un
+  pašvaldību institūciju amatpersonu un darbinieku atlīdzības likumā" (likumprojekts 79/Lp15);
+  publicēts "Latvijas Vēstnesī" 23.12.2026 Nr. 247 (OP 2026/247.5), stājas spēkā nākamajā dienā pēc
+  izsludināšanas. Pārejas noteikumu 52. punkts izteikts no jauna: valsts institūcijām mēnešalgas
+  ne zemākas par mēnešalgu grupas minimumu jānodrošina līdz 01.01.2027, pašvaldību institūcijām —
+  līdz 31.12.2030. Jaunie pārejas noteikumu 59. un 60. punkts nosaka 2027. gada bāzes mēnešalgas:
+  1237,06 €; finanšu un apdrošināšanas nozarē 2378,59 €; elektronisko sakaru un enerģētikas nozarē
+  1781,27 €; ostas valdes priekšsēdētājam 1273,38 €; tiesnešiem un prokuroriem vispārējā bāzes
+  mēnešalga piemērojama no 01.01.2027 līdz 2027. gada valsts budžeta likuma spēkā stāšanās dienai.
+avoti:
+  - url: https://www.vestnesis.lv/op/2026/247.5
+    veids: vestnesis
+  - url: https://likumi.lv/ta/id/373182
+    veids: likumi
+solijumi:
+  - id: lpv-valsts-algu-fonda-iesaldesana-4-gadi
+    virziens: par
+    pamatojums: >-
+      Izsludinātais likums 2027. gadam nosaka bāzes mēnešalgas 2026. gada līmenī, tā apturot no tām
+      atkarīgo mēnešalgu pieaugumu valsts un pašvaldību institūcijās — iesaldēšanas virzienā, bet
+      vienam gadam un tikai bāzes mēnešalgām, nevis visam valsts iestāžu un kapitālsabiedrību algu
+      fondam uz 4 gadiem.
+piezimes: >-
+  Saturs pārbaudīts "Latvijas Vēstneša" publikācijā OP 2026/247.5 (pieņemts 17.12.2026, izsludināts
+  Rīgā 23.12.2026, parakstījis Valsts prezidents E. Rinkēvičs). likumi.lv saite ņemta no Vēstneša
+  lapas, nav atvērta. Bāzes mēnešalgu summas sakrīt ar Saeimas paziņojumā minētajām 2026. gada bāzes
+  mēnešalgām (Notikums 2026-12-17-saeima-pienem-amatpersonu-atlidzibas-iesaldesanu, PR #172). Saeimas
+  paziņojums (17.12.) pašvaldību termiņu minēja kā 01.01.2031; izsludinātajā tekstā — 31.12.2030.
+  Iepriekšējie Notikumi: MK lēmums 01.12.2026 (PR #154), 45/Lp15 nodošana komisijām 03.12.2026
+  (PR #156), galīgais lasījums 17.12.2026 (PR #172). Kapitālsabiedrību valdes un padomes locekļu
+  atlīdzības iesaldēšana ir atsevišķs likums (50/Lp15), nav šī Notikuma daļa. Balsojuma nav
+  (izsludināšana).
+jautajums: >-
+  Statuss Solījumam lpv-valsts-algu-fonda-iesaldesana-4-gadi nav mainīts. Vai viena gada (2027)
+  bāzes mēnešalgu iesaldēšana valsts un pašvaldību institūcijās ir "daļējs iznākums jau spēkā"
+  (vertesana.md, Daļēji izpildīts) Solījumam "Uz 4 gadiem tiek iesaldēts visu valsts iestāžu un
+  kapitālsabiedrību algu fonds", vai tikai solis (Procesā)? Bāzes mēnešalgas iesaldēšana nenozīmē
+  iesaldētu algu fondu (fonds var augt ar amatu skaitu, kategorijām, piemaksām, mēnešalgu grupas
+  minimuma nodrošināšanu līdz 01.01.2027), un kapitālsabiedrības šis likums neaptver. Ja Daļēji
+  izpildīts vai Procesā — kurš Notikums noteicošais (šis vai agrākie PR #154/#156/#172, kas vēl nav
+  merge)?
