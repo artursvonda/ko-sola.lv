@@ -1,0 +1,42 @@
+id: 2026-12-23-izsludinata-degvielas-rezervju-maksas-apturesana
+datums: 2026-12-23
+nosaukums: Izsludināts likums, kas līdz 28.02.2027 aptur drošības rezervju pakalpojuma maksas piemērošanu (112/Lp15)
+apraksts: >-
+  Valsts prezidents 23.12.2026 izsludināja Saeimas 17.12.2026 pieņemto likumu "Grozījums
+  Enerģētikas likumā" (likumprojekts 112/Lp15); publicēts "Latvijas Vēstnesī" 23.12.2026 Nr. 247
+  (OP 2026/247.7), stājas spēkā nākamajā dienā pēc izsludināšanas. Likums papildina Enerģētikas
+  likuma pārejas noteikumus ar 113. punktu: no 01.01.2027 līdz 28.02.2027 netiek piemēroti likuma
+  72.1 panta pirmās un trešās daļas noteikumi par drošības rezervju pakalpojuma maksu un nokavējuma
+  naudu. Saeimas 17.12.2026 paziņojums šo apturēšanu sasaista ar degvielu: maksa ietilpst degvielas
+  gala cenā, un pagarinājuma mērķis ir mazināt degvielas cenu pieaugumu.
+avoti:
+  - url: https://www.vestnesis.lv/op/2026/247.7
+    veids: vestnesis
+  - url: https://www.likumi.lv/ta/id/373180
+    veids: likumi
+  - url: https://www.saeima.lv/lv/aktualitates/saeima-pagarina-atbalstu-degvielas-cenu-pieauguma-mazinasanai/
+    veids: saeima
+solijumi:
+  - id: lpv-degvielas-cenu-stabilizesanas-mehanismi
+    virziens: par
+    pamatojums: >-
+      Izsludinātais likums no 01.01.2027 līdz 28.02.2027 izslēdz no degvielas gala cenas drošības
+      rezervju pakalpojuma maksu, lai mazinātu degvielas cenu pieaugumu — tas ir spēkā esošs, bet
+      divu mēnešu pagaidu pasākums, nevis pastāvīgs mehānisms, un tā ietekme uz cenu salīdzinājumā ar
+      Lietuvu oficiālajā avotā nav novērtēta.
+piezimes: >-
+  Saturs pārbaudīts "Latvijas Vēstneša" publikācijā OP 2026/247.7 (pieņemts 17.12.2026, izsludināts
+  Rīgā 23.12.2026, parakstījis Valsts prezidents E. Rinkēvičs). likumi.lv saite ņemta no Vēstneša
+  lapas, nav atvērta. Izsludinātajā tekstā (113. punkts) nav vārdu "degviela" vai "naftas produkti" —
+  tas atsaucas uz Enerģētikas likuma 72.1 pantu; saikni ar degvielu dod Saeimas 17.12.2026 paziņojums.
+  Tekstā lietots termins "nokavējuma nauda". Saeimas paziņojums pagarinājumu raksturo "līdz 01.03.2027";
+  likuma tekstā — līdz 28.02.2027 ieskaitot. Galīgais lasījums 17.12.2026 — Notikums
+  2026-12-17-saeima-degvielas-drosibas-rezervju-maksas-apturesana (PR #176, vēl nav merge). Balsojuma
+  nav (izsludināšana).
+jautajums: >-
+  Statuss Solījumam lpv-degvielas-cenu-stabilizesanas-mehanismi nav mainīts (Nav vērtēts). Vai
+  izsludinātā divu mēnešu (01.01.–28.02.2027) drošības rezervju pakalpojuma maksas apturēšana ir
+  "degvielas cenu stabilizēšanas mehānisms" Solījuma izpratnē — un tad "daļējs iznākums jau spēkā"
+  (Daļēji izpildīts) vai tikai solis (Procesā) —, vai īslaicīgs atbalsts, kas Statusu neietekmē?
+  Vērtēšanas mērs (paplašinātā programma: degviela Latvijā nav dārgāka nekā Lietuvā) oficiālā
+  statistikā nav pārbaudīts. Ja Statusu maina — kurš Notikums noteicošais (šis vai 17.12.2026, PR #176)?
