@@ -25,8 +25,23 @@ solijumi:
       Ļauj ar brīvprātīgu iemaksu ieskaitīt pensiju apdrošināšanas stāžā laiku, kad māte 1991.–1995. gadā
       audzinājusi bērnu līdz astoņu gadu vecumam, — paplašina pensiju sistēmas sasaisti ar bērnu
       audzināšanu, bet tikai šim periodam; galīgais lasījums 14. Saeimā pirms 03.11.2026 Statusu nemaina.
+balsojums:
+  saeima: 14
+  id: 66e50b3f-a85e-43fe-861b-bd318eb99a2b
+  laiks: 2026-10-15T09:50:29
+  motivs: Grozījumi likumā “Par valsts sociālo apdrošināšanu” (1568/Lp14), 2.lasījums, steidzams
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/062c7d2c-2123-4ee0-986d-68303ccc7d41/download/14.saeimas-2026.gada-rudens-sesija-11-vote.xml
+  kopa: { par: 86, pret: 0, atturas: 0 }
+  frakcijas:
+    AS: { par: 11, pret: 0, atturas: 0, nebalsoja: 0 }
+    JV: { par: 23, pret: 0, atturas: 0, nebalsoja: 0 }
+    LPV: { par: 7, pret: 0, atturas: 0, nebalsoja: 1 }
+    NA: { par: 11, pret: 0, atturas: 0, nebalsoja: 1 }
+    PRO: { par: 8, pret: 0, atturas: 0, nebalsoja: 0 }
+    ZZS: { par: 12, pret: 0, atturas: 0, nebalsoja: 0 }
+    bez_frakcijas: { par: 14, pret: 0, atturas: 0, nebalsoja: 1 }
 piezimes: >-
   Galīgais lasījums (2.lasījums, steidzams) 14. Saeimā pēc vēlēšanām — Statusu nemaina (vertesana.md);
   Statusu var mainīt izsludināšana (atsevišķs Notikums). LIVS saite ierakstīta, bet nav atvērta (robots.txt);
   saturs pēc Saeimas preses relīzes.
-jautajums: "Balsojuma dati vēl nav publicēti (npm run --silent balsojums -- 2026-10-15 \"1568/Lp14), 2.lasījums\")"
+jautajums: ""
