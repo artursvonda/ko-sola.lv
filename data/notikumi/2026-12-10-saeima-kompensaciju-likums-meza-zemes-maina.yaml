@@ -25,10 +25,26 @@ solijumi:
     pamatojums: >-
       Likumprojekts papildina kompensāciju veidus par saimnieciskās darbības ierobežojumiem dabas
       teritorijās ar meža zemes maiņu — daudzveidīgākas kompensācijas.
+balsojums:
+  saeima: 15
+  id: 7a1be617-2f6d-4ad1-8e22-69c35a57eee3
+  laiks: 2026-12-10T16:33:02
+  motivs: Grozījumi likumā “Par kompensāciju par saimnieciskās darbības ierobežojumiem aizsargājamās teritorijās” (Saeimas kārtības ruļļa 39.p. kārtībā) (58/Lp15), 1.lasījums
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/58de6d85-9a39-4eb9-86c3-2ed0a18b5987/download/15.saeimas-2026.gada-rudens-sesija-13-vote.xml
+  kopa: { par: 86, pret: 0, atturas: 0 }
+  frakcijas:
+    AS: { par: 34, pret: 0, atturas: 0, nebalsoja: 1 }
+    JV: { par: 7, pret: 0, atturas: 0, nebalsoja: 0 }
+    LPV: { par: 12, pret: 0, atturas: 0, nebalsoja: 1 }
+    NA: { par: 10, pret: 0, atturas: 0, nebalsoja: 0 }
+    PRO: { par: 8, pret: 0, atturas: 0, nebalsoja: 0 }
+    SV/AJ: { par: 15, pret: 0, atturas: 0, nebalsoja: 0 }
 piezimes: >-
   Aktualitāte tieši saka "nolēma"/"pārņems" tikai par likumu "Par īpaši aizsargājamām dabas teritorijām"
   un Jūras vides aizsardzības un pārvaldības likumu; par kompensāciju likumu — tikai, ka deputāti
   "turpinās skatīt" saistītos grozījumus. Tāpēc Statusa maiņa (lpv-kompensacijas-zemes-ipasniekiem-par-ierobezojumiem
   → Procesā) nav pievienota, kamēr nav apstiprināts 15. Saeimas lēmums šo likumprojektu turpināt.
   Likumprojekta numurs aktualitātē nav minēts, LIVS nav atvērts.
-jautajums: "Vai 15. Saeima 10.12.2026 nolēma turpināt arī kompensāciju likuma grozījumus? Aktualitātē tikai \"turpinās skatīt\" — ja apstiprināts (LIVS vai balsojums), pievienot lpv-kompensacijas-zemes-ipasniekiem-par-ierobezojumiem Statusa maiņu → Procesā. Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-10 \"Par kompensāciju par saimnieciskās darbības ierobežojumiem\")"
+jautajums: Vai 15. Saeima 10.12.2026 nolēma turpināt arī kompensāciju likuma grozījumus? Aktualitātē tikai
+  "turpinās skatīt" — ja apstiprināts (LIVS vai balsojums), pievienot
+  lpv-kompensacijas-zemes-ipasniekiem-par-ierobezojumiem Statusa maiņu → Procesā.
