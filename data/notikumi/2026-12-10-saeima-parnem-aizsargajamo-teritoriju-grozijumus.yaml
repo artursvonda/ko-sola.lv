@@ -27,6 +27,20 @@ solijumi:
     pamatojums: >-
       15. Saeima turpina likumprojektu, kas nosaka vairākas jaunas aizsargājamas teritorijas un
       paplašina Natura 2000 tīklu, — solis ceļā uz saudzētās un aizsargātās valsts teritorijas daļas palielināšanu.
+balsojums:
+  saeima: 15
+  id: 72298533-561f-4ab2-ab6e-3ea79d573a6b
+  laiks: 2026-12-10T16:53:41
+  motivs: Grozījumi likumā “Par īpaši aizsargājamām dabas teritorijām” (Saeimas kārtības ruļļa 39.p. kārtībā) (59/Lp15), 1.lasījums
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/58de6d85-9a39-4eb9-86c3-2ed0a18b5987/download/15.saeimas-2026.gada-rudens-sesija-13-vote.xml
+  kopa: { par: 86, pret: 0, atturas: 0 }
+  frakcijas:
+    AS: { par: 35, pret: 0, atturas: 0, nebalsoja: 1 }
+    JV: { par: 5, pret: 0, atturas: 0, nebalsoja: 2 }
+    LPV: { par: 14, pret: 0, atturas: 0, nebalsoja: 0 }
+    NA: { par: 10, pret: 0, atturas: 0, nebalsoja: 0 }
+    PRO: { par: 8, pret: 0, atturas: 0, nebalsoja: 0 }
+    SV/AJ: { par: 14, pret: 0, atturas: 0, nebalsoja: 1 }
 piezimes: >-
   Lēmums turpināt 14. Saeimas likumprojektu (Kārtības ruļļa 39. p.) dod Procesā (vertesana.md).
   Likumprojekta numurs aktualitātē nav minēts, LIVS nav atvērts. Aktualitāte nenosaka jauno teritoriju
@@ -34,4 +48,4 @@ piezimes: >-
   Daļēji izpildīts posmā pēc pieņemtā likuma teksta. Tajā pašā sēdē pārņemti arī Jūras vides aizsardzības
   un pārvaldības likuma grozījumi (atsevišķs fakts, Solījums ar tiešu ietekmi nav atrasts); par saistītajiem
   kompensāciju likuma grozījumiem — atsevišķs Notikums.
-jautajums: "Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-10 \"Par īpaši aizsargājamām dabas teritorijām\")"
+jautajums: ""
