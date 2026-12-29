@@ -29,10 +29,24 @@ solijumi:
       15. Saeima turpina likumprojektu, kas tieši stingrina piekļuvi azartspēlēm (vecuma slieksnis 21 gads,
       obligāta apmeklētāju reģistrācija un spēlētāju identifikācija, organizētāju pienākums uzraudzīt un
       ierobežot riska spēlētājus), — solis ceļā uz stingrākiem spēļu zāļu un azartspēļu ierobežojumiem.
+balsojums:
+  saeima: 15
+  id: 72db1fb8-f9c0-4051-90bd-eff701c20909
+  laiks: 2026-12-17T23:15:45
+  motivs: Grozījumi Azartspēļu un izložu likumā (Saeimas kārtības ruļļa 39.p. kārtībā) (73/Lp15), 1.lasījums
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/58de6d85-9a39-4eb9-86c3-2ed0a18b5987/download/15.saeimas-2026.gada-rudens-sesija-13-vote.xml
+  kopa: { par: 81, pret: 0, atturas: 0 }
+  frakcijas:
+    AS: { par: 36, pret: 0, atturas: 0, nebalsoja: 2 }
+    JV: { par: 5, pret: 0, atturas: 0, nebalsoja: 1 }
+    LPV: { par: 14, pret: 0, atturas: 0, nebalsoja: 0 }
+    NA: { par: 7, pret: 0, atturas: 0, nebalsoja: 1 }
+    PRO: { par: 7, pret: 0, atturas: 0, nebalsoja: 2 }
+    SV/AJ: { par: 12, pret: 0, atturas: 0, nebalsoja: 1 }
 piezimes: >-
   Lēmums turpināt 14. Saeimas likumprojektu (Kārtības ruļļa 39. p.) dod Procesā (vertesana.md).
   15. Saeimas numurs 73/Lp15 un atbildīgā komisija pēc 13. sēdes darba kārtības atvērtajiem datiem
   (seq 00065, sēdes turpinājums 17.12.2026) un Saeimas aktualitātes saites; 14. Saeimas numurs 705/Lp14
   pēc Budžeta komisijas 08.12.2026 aktualitātes saites uz 14. Saeimas LIVS (LIVS nav atvērts). Saeimas
   paziņojumos nav minēti reklāmas ierobežojumi, tāpēc pro-azartspelu-kreditu-reklama-sporta nav iekļauts.
-jautajums: "Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-17 \"Grozījumi Azartspēļu un izložu likumā\")"
+jautajums: ""
