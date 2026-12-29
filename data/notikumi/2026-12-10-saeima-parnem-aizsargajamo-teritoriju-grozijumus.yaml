@@ -1,0 +1,51 @@
+id: 2026-12-10-saeima-parnem-aizsargajamo-teritoriju-grozijumus
+datums: 2026-12-10
+nosaukums: 15. Saeima turpina izskatīt grozījumus likumā "Par īpaši aizsargājamām dabas teritorijām" (Natura 2000 paplašināšana)
+apraksts: >-
+  Saeima 2026. gada 10. decembrī nolēma pārņemt iepriekšējā sasaukumā neizskatītos grozījumus likumā
+  "Par īpaši aizsargājamām dabas teritorijām", kas paplašina Natura 2000 tīklu un nosaka vairākas
+  jaunas aizsargājamas teritorijas. Grozījumi nepieciešami, lai novērstu Eiropas Komisijas pret Latviju
+  ierosināto pārkāpuma procedūru par atsevišķu biotopu (arī veco mežu un zālāju) un sugu nepietiekamu
+  aizsardzību. Atbildīgā — Tautsaimniecības, agrārās, vides un reģionālās politikas komisija;
+  pārņemtais likumprojekts uzskatāms par pieņemtu 1. lasījumā.
+avoti:
+  - url: https://www.saeima.lv/lv/aktualitates/deputati-turpinas-vertet-aizsargajamo-teritoriju-paplasinasanu-un-kompensaciju-mehanismus/
+    veids: saeima
+solijumi:
+  - id: pro-stingri-aizsargata-teritorija-10-procenti
+    virziens: par
+    pamatojums: >-
+      15. Saeima turpina likumprojektu, kas nosaka vairākas jaunas aizsargājamas teritorijas un
+      paplašina Natura 2000 tīklu, — solis ceļā uz lielāku aizsargātās teritorijas īpatsvaru.
+  - id: pro-mezu-stingra-aizsardziba-17-procenti
+    virziens: par
+    pamatojums: >-
+      Turpinātais likumprojekts paplašina aizsargājamo teritoriju tīklu, lai novērstu veco mežu un citu
+      biotopu nepietiekamu aizsardzību, — solis ceļā uz vecu un bioloģiski vērtīgu mežu aizsardzības palielināšanu.
+  - id: jv-dabas-kapitals-30-procenti-teritorijas
+    virziens: par
+    pamatojums: >-
+      15. Saeima turpina likumprojektu, kas nosaka vairākas jaunas aizsargājamas teritorijas un
+      paplašina Natura 2000 tīklu, — solis ceļā uz saudzētās un aizsargātās valsts teritorijas daļas palielināšanu.
+balsojums:
+  saeima: 15
+  id: 72298533-561f-4ab2-ab6e-3ea79d573a6b
+  laiks: 2026-12-10T16:53:41
+  motivs: Grozījumi likumā “Par īpaši aizsargājamām dabas teritorijām” (Saeimas kārtības ruļļa 39.p. kārtībā) (59/Lp15), 1.lasījums
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/58de6d85-9a39-4eb9-86c3-2ed0a18b5987/download/15.saeimas-2026.gada-rudens-sesija-13-vote.xml
+  kopa: { par: 86, pret: 0, atturas: 0 }
+  frakcijas:
+    AS: { par: 35, pret: 0, atturas: 0, nebalsoja: 1 }
+    JV: { par: 5, pret: 0, atturas: 0, nebalsoja: 2 }
+    LPV: { par: 14, pret: 0, atturas: 0, nebalsoja: 0 }
+    NA: { par: 10, pret: 0, atturas: 0, nebalsoja: 0 }
+    PRO: { par: 8, pret: 0, atturas: 0, nebalsoja: 0 }
+    SV/AJ: { par: 14, pret: 0, atturas: 0, nebalsoja: 1 }
+piezimes: >-
+  Lēmums turpināt 14. Saeimas likumprojektu (Kārtības ruļļa 39. p.) dod Procesā (vertesana.md).
+  Likumprojekta numurs aktualitātē nav minēts, LIVS nav atvērts. Aktualitāte nenosaka jauno teritoriju
+  skaitu, platību un aizsardzības režīmu (vai tās ir stingri aizsargātas) — tas būs jāvērtē Izpildīts /
+  Daļēji izpildīts posmā pēc pieņemtā likuma teksta. Tajā pašā sēdē pārņemti arī Jūras vides aizsardzības
+  un pārvaldības likuma grozījumi (atsevišķs fakts, Solījums ar tiešu ietekmi nav atrasts); par saistītajiem
+  kompensāciju likuma grozījumiem — atsevišķs Notikums.
+jautajums: ""
