@@ -1,7 +1,7 @@
 // npm run --silent balsojums -- <YYYY-MM-DD> [meklējums] [--visi]
 // → Notikuma `balsojums` YAML no Saeimas sēžu atvērtajiem datiem (data.gov.lv `saeimas-sedes`).
 // meklējums: VOTING_ID vai teksta daļa no balsojuma motīva (piem., "1065/Lp14").
-// Procedūras balsojumus (priekšlikumi, steidzamība) izlaiž, ja nav --visi vai VOTING_ID.
+// Procedūras balsojumus (priekšlikumi, steidzamība, darba kārtība) izlaiž, ja nav --visi vai VOTING_ID.
 // Bez meklējuma vai ar vairākiem atbilstošiem — saraksts; YAML tikai, ja atbilst tieši viens.
 import { parseArgs } from "node:util";
 import { balsojumaRinda, balsojumaYaml, mekletBalsojumus } from "./lib/balsojumi-avots.js";

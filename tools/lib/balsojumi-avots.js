@@ -7,7 +7,8 @@ const UA = { "User-Agent": "ko-sola.lv (+https://github.com/artursvonda/ko-sola.
 // Fails parādās dažas dienas pēc sēdes; logs ar rezervi.
 const LOGS_DIENAS = 30;
 
-const PROCEDURA = /^Par (priekšlikumu|likumprojekta atzīšanu par steidzamu)\b/;
+export const PROCEDURA =
+  /^Par (priekšlikumu|likumprojekta atzīšanu par steidzamu)\b|^Par (likumprojekta|lēmuma projekta) .*iekļaušanu Saeimas sēdes darba kārtībā/;
 const ID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 async function lejupieladet(url) {

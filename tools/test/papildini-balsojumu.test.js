@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { parse } from "yaml";
+import { PROCEDURA } from "../lib/balsojumi-avots.js";
 import { balsojumaVaicajums, pievienotBalsojumu } from "../lib/papildini-balsojumu.js";
 
 const notikums = (jautajums) => `id: x\npiezimes: >-\n  Pirmā rinda.\n  Otrā rinda.\njautajums: ${jautajums}\n`;
@@ -26,4 +27,11 @@ test("papildini: cits jautājums vai esošs balsojums → null", () => {
   assert.equal(balsojumaVaicajums(notikums('"Kāds Statuss?"')), null);
   assert.equal(balsojumaVaicajums(notikums('""')), null);
   assert.equal(balsojumaVaicajums(B + notikums(`'Balsojuma dati (npm run balsojums -- 2026-10-08 "x")'`)), null);
+});
+
+test("balsojumu meklēšana: procedūras balsojumi atpazīti, balsojums par pašu lēmumu — nē", () => {
+  assert.match("Par likumprojekta Grozījumi Darba likumā (77/Lp15), 1.lasījums iekļaušanu Saeimas sēdes darba kārtībā", PROCEDURA);
+  assert.match("Par lēmuma projekta Par Saeimas piekrišanu (35/Lm15) iekļaušanu Saeimas sēdes darba kārtībā", PROCEDURA);
+  assert.doesNotMatch("Par Saeimas piekrišanu valsts galvojuma sniegšanai (35/Lm15)", PROCEDURA);
+  assert.doesNotMatch("Grozījumi Darba likumā (77/Lp15), 1.lasījums", PROCEDURA);
 });
