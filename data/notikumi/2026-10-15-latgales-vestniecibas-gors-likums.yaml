@@ -29,7 +29,25 @@ solijumi:
     pamatojums: >-
       Likumā noteiktais GORS darbības mērķis ir Latgales kultūrvēsturiskās vides un kultūrtelpas saglabāšana
       un ilgtspējīga attīstība.
+balsojums:
+  saeima: 14
+  id: 7806abf4-1237-42cd-bbc7-c9e55abddade
+  laiks: 2026-10-15T10:02:27
+  motivs: Latgales vēstniecības GORS likums (1481/Lp14), 3.lasījums
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/062c7d2c-2123-4ee0-986d-68303ccc7d41/download/14.saeimas-2026.gada-rudens-sesija-11-vote.xml
+  kopa: { par: 69, pret: 10, atturas: 0 }
+  frakcijas:
+    AS: { par: 10, pret: 0, atturas: 0, nebalsoja: 0 }
+    JV: { par: 20, pret: 0, atturas: 0, nebalsoja: 3 }
+    LPV: { par: 0, pret: 7, atturas: 0, nebalsoja: 0 }
+    NA: { par: 12, pret: 0, atturas: 0, nebalsoja: 0 }
+    PRO: { par: 8, pret: 0, atturas: 0, nebalsoja: 0 }
+    ZZS: { par: 12, pret: 0, atturas: 0, nebalsoja: 0 }
+    bez_frakcijas: { par: 7, pret: 3, atturas: 0, nebalsoja: 3 }
+  komentars: "Deputāte Evika Siliņa iesniegumā raksta, ka ir kļūdījusies balsojumā. Viņas balsojums ir “PAR”\r
+
+    Deputāte Inese Lībiņa-Egnere iesniegumā raksta, ka ir kļūdījusies balsojumā. Viņas balsojums ir “PAR”."
 piezimes: >-
   Saturs pēc Saeimas preses relīzes; LIVS (titania.saeima.lv) nav atvērts (robots.txt). Likums vēl nav
   izsludināts — izsludināšana būs atsevišķs Notikums.
-jautajums: "Balsojuma dati vēl nav publicēti (npm run --silent balsojums -- 2026-10-15 \"1481/Lp14), 3.lasījums\")"
+jautajums: ""
