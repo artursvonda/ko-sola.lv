@@ -16,3 +16,12 @@ avoti:
 nesakritiba: ""
 piezimes: '"-ot" daļa ar savu iznākumu (§1); citēts viss teikums. Vērtē, vai atbalsts (atlīdzība, pabalsti) audžuģimenēm palielināts.'
 jautajums: ""
+statusa_mainas:
+  - datums: 2026-10-16
+    statuss: daleji-izpildits
+    notikumi: [2026-10-16-specializeto-audzugimenu-atbalsts-veselibas-apdrosinasana]
+    pamatojums: >-
+      Publicēti MK noteikumi Nr. 620 un Nr. 621 (spēkā no 17.10.2026) dod specializētajām audžuģimenēm
+      veselības apdrošināšanu un kompensāciju līdz 70 euro — atbalsts palielināts vienai no divām solītajām
+      grupām; audžuģimenēm bez specializācijas atbalsts nemainās, tāpat atlīdzības formulas un pabalsti
+      (vertesana.md: Daļēji izpildīts).
