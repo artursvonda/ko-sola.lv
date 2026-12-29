@@ -1,0 +1,49 @@
+id: 2026-10-08-nacionalas-drosibas-likums-galigais-lasijums
+datums: 2026-10-08
+nosaukums: Saeima galīgajā lasījumā pieņem grozījumus Nacionālās drošības likumā (1372/Lp14)
+apraksts: >-
+  14. Saeima 2026. gada 8. oktobrī trešajā (galīgajā) lasījumā pieņēma Ministru kabineta 22.05.2026
+  iesniegto likumprojektu "Grozījumi Nacionālās drošības likumā" (1372/Lp14). Pēc Saeimas likumprojekta
+  apraksta tas pilnveido kritiskās infrastruktūras un nacionālajai drošībai nozīmīgu komercsabiedrību,
+  biedrību un nodibinājumu apdraudējuma izvērtēšanas un novēršanas mehānismu, nosaka īpašus ierobežojumus
+  D kategorijas kritiskās infrastruktūras subjektiem, lai novērstu Krievijai vai Baltkrievijai piederīgu
+  personu apdraudošu ietekmi, izsmeļošāk definē patiesā labuma guvēja statusu (10 % līdzdalības slieksnis)
+  un atceļ iespēju saņemt Ministru kabineta atļauju ar noklusējumu. Likums vēl nav izsludināts.
+avoti:
+  - url: https://titania.saeima.lv/LIVS14/saeimalivs14.nsf/webSasaiste?OpenView&restricttocategory=1372/Lp14
+    veids: saeima
+  - url: https://www.lsm.lv/raksts/zinas/latvija/08.10.2026-aizliedz-agresorvalstu-pilsoniem-iegut-butisku-lidzdalibu-vai-izskirosu-ietekmi-kritiskaja-infrastruktura.a666684/
+    veids: zinas
+solijumi:
+  - id: as-kritiskas-infrastrukturas-noturiba
+    virziens: par
+    pamatojums: >-
+      Stiprina kritiskās infrastruktūras noturību, ierobežojot Krievijai vai Baltkrievijai piederīgu personu
+      ietekmi kritiskās infrastruktūras subjektos un atceļot Ministru kabineta atļauju ar noklusējumu.
+  - id: as-noturiba-pret-agresiju-un-hibriduzbrukumiem
+    virziens: par
+    pamatojums: >-
+      Likumprojekta mērķis ir novērst Krievijai vai Baltkrievijai piederīgu personu apdraudošu ietekmi
+      kritiskajā infrastruktūrā un nacionālajai drošībai nozīmīgās organizācijās, kas tieši stiprina
+      noturību pret Krievijas hibrīdietekmi.
+balsojums:
+  saeima: 14
+  id: 95907a0c-b49d-4f61-bccb-e11639655b60
+  laiks: 2026-10-08T10:00:25
+  motivs: Grozījumi Nacionālās drošības likumā (1372/Lp14), 3.lasījums
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/8c542ef9-f103-49fe-9e0d-d5c56b488105/download/14.saeimas-2026.gada-rudens-sesija-9-vote.xml
+  kopa: { par: 75, pret: 2, atturas: 0 }
+  frakcijas:
+    AS: { par: 10, pret: 0, atturas: 0, nebalsoja: 0 }
+    JV: { par: 22, pret: 0, atturas: 0, nebalsoja: 1 }
+    LPV: { par: 7, pret: 0, atturas: 0, nebalsoja: 0 }
+    NA: { par: 9, pret: 0, atturas: 0, nebalsoja: 0 }
+    PRO: { par: 7, pret: 0, atturas: 0, nebalsoja: 0 }
+    ZZS: { par: 13, pret: 0, atturas: 0, nebalsoja: 1 }
+    bez_frakcijas: { par: 7, pret: 2, atturas: 0, nebalsoja: 4 }
+piezimes: >-
+  Galīgais lasījums 14. Saeimā Vērtēšanas periodā Statusu nemaina (vertesana.md); abi Solījumi ir
+  Nepārbaudāmi. Saturs pēc saeima.lv/lawdata.json likumprojekta apraksta (statuss 13.10.2026: "Nodots
+  Juridiskā biroja vadītājam", izsludināšanas datuma nav); likumi.lv Nacionālās drošības likuma
+  konsolidētajā tekstā 13.10.2026 jaunākie grozījumi ir 03.09.2026 likums. Izsludināšana — atsevišķs Notikums.
+jautajums: ""
