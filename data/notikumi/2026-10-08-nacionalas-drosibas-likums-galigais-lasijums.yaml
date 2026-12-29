@@ -26,9 +26,24 @@ solijumi:
       Likumprojekta mērķis ir novērst Krievijai vai Baltkrievijai piederīgu personu apdraudošu ietekmi
       kritiskajā infrastruktūrā un nacionālajai drošībai nozīmīgās organizācijās, kas tieši stiprina
       noturību pret Krievijas hibrīdietekmi.
+balsojums:
+  saeima: 14
+  id: 95907a0c-b49d-4f61-bccb-e11639655b60
+  laiks: 2026-10-08T10:00:25
+  motivs: Grozījumi Nacionālās drošības likumā (1372/Lp14), 3.lasījums
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/8c542ef9-f103-49fe-9e0d-d5c56b488105/download/14.saeimas-2026.gada-rudens-sesija-9-vote.xml
+  kopa: { par: 75, pret: 2, atturas: 0 }
+  frakcijas:
+    AS: { par: 10, pret: 0, atturas: 0, nebalsoja: 0 }
+    JV: { par: 22, pret: 0, atturas: 0, nebalsoja: 1 }
+    LPV: { par: 7, pret: 0, atturas: 0, nebalsoja: 0 }
+    NA: { par: 9, pret: 0, atturas: 0, nebalsoja: 0 }
+    PRO: { par: 7, pret: 0, atturas: 0, nebalsoja: 0 }
+    ZZS: { par: 13, pret: 0, atturas: 0, nebalsoja: 1 }
+    bez_frakcijas: { par: 7, pret: 2, atturas: 0, nebalsoja: 4 }
 piezimes: >-
   Galīgais lasījums 14. Saeimā Vērtēšanas periodā Statusu nemaina (vertesana.md); abi Solījumi ir
   Nepārbaudāmi. Saturs pēc saeima.lv/lawdata.json likumprojekta apraksta (statuss 13.10.2026: "Nodots
   Juridiskā biroja vadītājam", izsludināšanas datuma nav); likumi.lv Nacionālās drošības likuma
   konsolidētajā tekstā 13.10.2026 jaunākie grozījumi ir 03.09.2026 likums. Izsludināšana — atsevišķs Notikums.
-jautajums: "Balsojuma dati vēl nav publicēti (npm run --silent balsojums -- 2026-10-08 \"1372/Lp14), 3.lasījums\")."
+jautajums: ""
