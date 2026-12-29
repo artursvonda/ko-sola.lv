@@ -24,6 +24,20 @@ solijumi:
     pamatojums: >-
       Saeima pieņem likumu, kas paredz valsts galvojumu airBaltic saistībām līdz 175 milj. eiro, —
       jaunu valsts atbalsta instrumentu, nevis valsts finansējuma pārtraukšanu.
+balsojums:
+  saeima: 15
+  id: ccbdab0f-af46-4239-b99b-4e13d30671b3
+  laiks: 2026-11-26T16:48:00
+  motivs: Grozījumi “Air Baltic Corporation AS” finanšu stabilizācijas pasākumu likumā (22/Lp15), 2.lasījums, steidzams
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/8bf8db91-17f2-49ed-976d-51ef5699ee1d/download/15.saeimas-2026.gada-rudens-sesija-9-vote.xml
+  kopa: { par: 77, pret: 19, atturas: 0 }
+  frakcijas:
+    AS: { par: 38, pret: 0, atturas: 0, nebalsoja: 0 }
+    JV: { par: 7, pret: 0, atturas: 0, nebalsoja: 0 }
+    LPV: { par: 12, pret: 4, atturas: 0, nebalsoja: 0 }
+    NA: { par: 10, pret: 0, atturas: 0, nebalsoja: 0 }
+    PRO: { par: 10, pret: 0, atturas: 0, nebalsoja: 0 }
+    SV/AJ: { par: 0, pret: 15, atturas: 0, nebalsoja: 0 }
 piezimes: >-
   Vēstnesī (OP 2026/229B.1): "Likums Saeimā pieņemts 2026. gada 26. novembrī", parakstīts Rīgā
   27.11.2026, stājas spēkā nākamajā dienā pēc izsludināšanas; tātad 26.11 bija galīgais lasījums
@@ -32,5 +46,4 @@ piezimes: >-
   atsevišķs Saeimas lēmums un finanšu ministra rīcība; Solījums "pārtraukt finansēt" nav galīgi
   padarīts nereāls. likumi.lv saite nav atvērta (robots.txt). Saistīts: MK 24.11.2026 konceptuālais
   atbalsts galvojumam. Norāde — LSM ziņa (tikai saite).
-jautajums: >-
-  Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-11-26 "22/Lp15), 2.lasījums").
+jautajums: ""
