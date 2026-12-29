@@ -21,9 +21,24 @@ solijumi:
       tuvina Solījuma iznākumu — Valsts kontroles revīziju Saeimas budžetam; lietderības un atbilstības
       revīzijas izslēgtas. 14. Saeimas galīgais lasījums pirms 03.11.2026 Statusu nemaina (vertesana.md);
       Statusu var mainīt izsludināšana.
+balsojums:
+  saeima: 14
+  id: ad450f0e-8636-4ab3-811a-4222e57c38f5
+  laiks: 2026-10-29T15:00:00
+  motivs: Grozījums Valsts kontroles likumā (1555/Lp14), 3.lasījums
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/862af970-46fb-4891-8d13-8e8f1472ce16/download/14.saeimas-2026.gada-rudens-sesija-13-vote.xml
+  kopa: { par: 88, pret: 0, atturas: 0 }
+  frakcijas:
+    AS: { par: 11, pret: 0, atturas: 0, nebalsoja: 0 }
+    JV: { par: 21, pret: 0, atturas: 0, nebalsoja: 0 }
+    LPV: { par: 7, pret: 0, atturas: 0, nebalsoja: 0 }
+    NA: { par: 11, pret: 0, atturas: 0, nebalsoja: 0 }
+    PRO: { par: 9, pret: 0, atturas: 0, nebalsoja: 0 }
+    ZZS: { par: 14, pret: 0, atturas: 0, nebalsoja: 0 }
+    bez_frakcijas: { par: 15, pret: 0, atturas: 0, nebalsoja: 2 }
 piezimes: >-
   Saturs pēc Saeimas preses relīzes (29.10.2026); likumprojekta numurs relīzē nav nosaukts (relīzes saitē
   uz LIVS — 1555/Lp14, nav pārbaudīts; LIVS nav atvērts, robots.txt). Spēkā stāšanās datums relīzē nav
   norādīts. Pēc izsludināšanas jāvērtē, vai finanšu revīzija bez lietderības un atbilstības revīzijām ir
   Izpildīts vai Daļēji izpildīts. LSM ziņa bija norāde.
-jautajums: "Balsojuma dati nav pieejami routine vidē (npm run --silent balsojums -- 2026-10-29 \"Valsts kontroles likumā\": getaddrinfo ENOTFOUND data.gov.lv)"
+jautajums: ""
