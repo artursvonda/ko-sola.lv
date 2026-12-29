@@ -25,9 +25,24 @@ solijumi:
       Grozījumi pastiprina kriminālatbildību par nelikumīgas migrācijas organizēšanu, ko autori saista
       ar apdraudējumu valsts robežai un nacionālajai drošībai — vēršanās pret organizēto noziedzību un
       migrācijas instrumentalizāciju.
+balsojums:
+  saeima: 14
+  id: a0aeea5d-2ce9-43b1-913d-5e884b13bae4
+  laiks: 2026-10-15T11:35:28
+  motivs: Grozījumi Krimināllikumā (1530/Lp14), 2.lasījums, steidzams
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/062c7d2c-2123-4ee0-986d-68303ccc7d41/download/14.saeimas-2026.gada-rudens-sesija-11-vote.xml
+  kopa: { par: 82, pret: 0, atturas: 0 }
+  frakcijas:
+    AS: { par: 11, pret: 0, atturas: 0, nebalsoja: 0 }
+    JV: { par: 20, pret: 0, atturas: 0, nebalsoja: 1 }
+    LPV: { par: 8, pret: 0, atturas: 0, nebalsoja: 0 }
+    NA: { par: 12, pret: 0, atturas: 0, nebalsoja: 0 }
+    PRO: { par: 8, pret: 0, atturas: 0, nebalsoja: 0 }
+    ZZS: { par: 11, pret: 0, atturas: 0, nebalsoja: 0 }
+    bez_frakcijas: { par: 12, pret: 0, atturas: 0, nebalsoja: 0 }
 piezimes: >-
   Galīgais lasījums (steidzams likumprojekts) 14. Saeimā Vērtēšanas periodā Statusu nemaina
   (vertesana.md); abi Solījumi ir Nepārbaudāmi. Saturs pēc Saeimas preses paziņojuma: panti un
   iepriekšējās sankcijas nelikumīgas uzturēšanās organizēšanai tajā nav norādīti; likumprojekta numurs —
   no paziņojuma saites (LIVS nav atvērts). Izsludināšana — atsevišķs Notikums.
-jautajums: "Balsojuma dati nav pieejami routine vidē (npm run --silent balsojums -- 2026-10-15 \"1530/Lp14), 2.lasījums\")."
+jautajums: ""
