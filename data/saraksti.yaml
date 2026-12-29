@@ -19,6 +19,7 @@
 - slug: sv
   nosaukums: SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI
   isais_nosaukums: Suverēnā vara
+  frakcija: SV/AJ
   saisinajums: SV
   nr: 1
   avoti:
@@ -38,6 +39,7 @@
 - slug: na
   nosaukums: Nacionālā apvienība "Visu Latvijai!"–"Tēvzemei un Brīvībai/LNNK"
   isais_nosaukums: Nacionālā apvienība
+  frakcija: NA
   saisinajums: NA
   nr: 5
   avoti:
@@ -55,6 +57,7 @@
 - slug: as
   nosaukums: "APVIENOTAIS SARAKSTS – Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija"
   isais_nosaukums: Apvienotais saraksts
+  frakcija: AS
   saisinajums: AS
   nr: 7
   avoti:
@@ -76,6 +79,7 @@
 - slug: lpv
   nosaukums: LATVIJA PIRMAJĀ VIETĀ
   isais_nosaukums: Latvija pirmajā vietā
+  frakcija: LPV
   saisinajums: LPV
   nr: 8
   avoti:
@@ -111,6 +115,7 @@
 - slug: jv
   nosaukums: Jaunā VIENOTĪBA
   isais_nosaukums: Jaunā VIENOTĪBA
+  frakcija: JV
   saisinajums: JV
   nr: 9
   avoti:
@@ -154,6 +159,7 @@
 - slug: pro
   nosaukums: PROGRESĪVIE
   isais_nosaukums: Progresīvie
+  frakcija: PRO
   saisinajums: PRO
   nr: 14
   avoti:

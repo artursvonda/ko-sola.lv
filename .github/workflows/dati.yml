@@ -4,6 +4,8 @@ on:
   pull_request:
   push:
     branches: [main]
+  # `balsojumi.yml` palaiž uz PR zara (GITHUB_TOKEN push `pull_request` neiedarbina).
+  workflow_dispatch:
 
 jobs:
   parbaude:
@@ -19,7 +21,8 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run parbaude
-      # Publicētie ID nepazūd (#105): PR — pret `main` (merge commit pirmais vecāks), push — pret iepriekšējo `main`.
-      - run: npm run stabilitate -- ${{ github.event_name == 'push' && github.event.before || 'HEAD^1' }}
+      # Publicētie ID nepazūd (#105): PR — pret `main` (merge commit pirmais vecāks), push — pret iepriekšējo `main`,
+      # workflow_dispatch — pret vietu, kur zars atdalīts no `main`.
+      - run: npm run stabilitate -- ${{ github.event_name == 'push' && github.event.before || github.event_name == 'workflow_dispatch' && '"$(git merge-base origin/main HEAD)"' || 'HEAD^1' }}
       - run: KO_DATI=fixtures npm run build
       - run: npm run build
