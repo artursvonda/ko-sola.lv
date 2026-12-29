@@ -20,11 +20,10 @@ piezimes: "CVK teikums sadalīts pēc paplašinātās programmas dalījuma (§4)
 jautajums: ""
 statusa_mainas:
   - datums: 2026-11-12
-    statuss: izpildits
+    statuss: daleji-izpildits
     notikumi: [2026-11-12-mk-daudzdzivoklu-eku-atjaunosanas-atbalsta-programma]
     pamatojums: >-
       Izsludināti MK noteikumi Nr. 678 (spēkā no 13.11.2026; atbalsts pēc MK paziņojuma pieejams no
-      04.01.2027) izveido jaunus finanšu un riska mazināšanas rīkus energoefektivitātes pasākumiem —
-      procentu likmes subsīdiju un Altum garantiju līdz 80 % no cita finansētāja aizdevuma —
-      vērtēšanas avota iznākums: normatīvs pieņemts un izsludināts (vertesana.md, "Pieņemts, bet
-      stājas spēkā vēlāk").
+      04.01.2027) izveido jaunu finanšu rīku — procentu likmes subsīdiju cita finansētāja aizdevumam. Jauna
+      riska mazināšanas rīka nav: Altum garantija bija paredzēta jau iepriekšējā atbalsta programmā
+      (vertesana.md: Daļēji izpildīts).
