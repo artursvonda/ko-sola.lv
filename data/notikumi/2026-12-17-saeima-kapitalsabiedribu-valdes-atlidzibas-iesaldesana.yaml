@@ -25,6 +25,20 @@ solijumi:
       padomes locekļu atlīdzības pieaugumu — daļējs solis kapitālsabiedrību algu fonda iesaldēšanas
       virzienā (tikai valdes un padomes, ne viss algu fonds, un uz vienu vai diviem gadiem, nevis
       četriem); likums vēl nav izsludināts.
+balsojums:
+  saeima: 15
+  id: 22012ac1-44ff-4819-b2e5-57ad9b61ff37
+  laiks: 2026-12-17T21:25:02
+  motivs: Grozījums Publiskas personas kapitāla daļu un kapitālsabiedrību pārvaldības likumā (50/Lp15), 2.lasījums, steidzams
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/58de6d85-9a39-4eb9-86c3-2ed0a18b5987/download/15.saeimas-2026.gada-rudens-sesija-13-vote.xml
+  kopa: { par: 82, pret: 0, atturas: 0 }
+  frakcijas:
+    AS: { par: 37, pret: 0, atturas: 0, nebalsoja: 1 }
+    JV: { par: 6, pret: 0, atturas: 0, nebalsoja: 0 }
+    LPV: { par: 12, pret: 0, atturas: 0, nebalsoja: 2 }
+    NA: { par: 7, pret: 0, atturas: 0, nebalsoja: 0 }
+    PRO: { par: 7, pret: 0, atturas: 0, nebalsoja: 0 }
+    SV/AJ: { par: 13, pret: 0, atturas: 0, nebalsoja: 0 }
 piezimes: >-
   Avoti: Saeimas paziņojums (17.12.2026) un 13. sēdes darba kārtības atvērtie dati — ieraksts
   DKP_SEQUENCE 00055: 50/Lp15, iesniedzēja Budžeta un finanšu (nodokļu) komisija, iesniegts
@@ -37,11 +51,9 @@ piezimes: >-
   galīgajā lasījumā termiņš saīsināts līdz vienam gadam. Likuma teksts (LIVS) nav atvērts
   (robots.txt). Saistīts, bet atsevišķs Notikums: tajā pašā sēdē pieņemtais 79/Lp15 (amatpersonu
   bāzes mēnešalgu iesaldēšana 2027. gadā; PR #172). Izsludināšana — atsevišķs Notikums. LSM ziņa — tikai norāde.
-jautajums: >-
-  Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-17 "50/Lp15), 2.lasījums").
-  Iesaldēšanas periods jāpārbauda pieņemtā likuma tekstā (LIVS vai izsludinātajā redakcijā): Saeimas
-  paziņojums min 2027. un 2028. gadu, bet LSM ziņa — ka galīgajā lasījumā saīsināts uz vienu gadu;
-  pēc tam precizēt `apraksts` un `pamatojums`. Statuss Solījumam lpv-valsts-algu-fonda-iesaldesana-4-gadi
-  nav mainīts: galīgais lasījums bez izsludināšanas Izpildīts/Daļēji izpildīts nedod, un tas pats
-  atvērtais jautājums kā PR #154, #156 un #172 — vai šāda daļēja iesaldēšana (tikai valdes un padomes
-  atlīdzība, 1–2 gadi) ir pietiekams "formāls solis" Procesā?
+jautajums: 'Iesaldēšanas periods jāpārbauda pieņemtā likuma tekstā (LIVS vai izsludinātajā redakcijā): Saeimas
+  paziņojums min 2027. un 2028. gadu, bet LSM ziņa — ka galīgajā lasījumā saīsināts uz vienu gadu; pēc tam
+  precizēt `apraksts` un `pamatojums`. Statuss Solījumam lpv-valsts-algu-fonda-iesaldesana-4-gadi nav mainīts:
+  galīgais lasījums bez izsludināšanas Izpildīts/Daļēji izpildīts nedod, un tas pats atvērtais jautājums kā PR
+  #154, #156 un #172 — vai šāda daļēja iesaldēšana (tikai valdes un padomes atlīdzība, 1–2 gadi) ir pietiekams
+  "formāls solis" Procesā?'
