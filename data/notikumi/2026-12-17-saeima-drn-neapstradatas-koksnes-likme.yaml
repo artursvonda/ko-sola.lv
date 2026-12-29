@@ -32,6 +32,20 @@ solijumi:
       Nodoklis neapstrādātai koksnei, ko realizē ārpus ES un EEZ, paliek, bet tā likme pirms
       piemērošanas sākuma samazināta no 75 €/m³ (2027) un 115 €/m³ (2028) uz 5 €/m³ — solītā
       nodokļa iznākums tiek būtiski vājināts.
+balsojums:
+  saeima: 15
+  id: 9f615b19-4ee8-49f7-80da-e86dfd593f24
+  laiks: 2026-12-17T22:35:19
+  motivs: Grozījumi Dabas resursu nodokļa likumā (5/Lp15), 2.lasījums, steidzams
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/58de6d85-9a39-4eb9-86c3-2ed0a18b5987/download/15.saeimas-2026.gada-rudens-sesija-13-vote.xml
+  kopa: { par: 59, pret: 18, atturas: 0 }
+  frakcijas:
+    AS: { par: 37, pret: 0, atturas: 0, nebalsoja: 1 }
+    JV: { par: 0, pret: 6, atturas: 0, nebalsoja: 0 }
+    LPV: { par: 14, pret: 0, atturas: 0, nebalsoja: 0 }
+    NA: { par: 7, pret: 0, atturas: 0, nebalsoja: 1 }
+    PRO: { par: 1, pret: 1, atturas: 0, nebalsoja: 7 }
+    SV/AJ: { par: 0, pret: 11, atturas: 0, nebalsoja: 2 }
 piezimes: >-
   Avoti: Saeimas paziņojums (17.12.2026) un 13. sēdes darba kārtības atvērtie dati — ieraksts
   DKP_SEQUENCE 00056 (Nr. 67): 5/Lp15, iesniedzēja Budžeta un finanšu (nodokļu) komisija, iesniegts
@@ -45,14 +59,11 @@ piezimes: >-
   115 €/m³ no 01.01.2028 — t. i., solītais nodoklis tika ieviests jau pirms vēlēšanām (vertesana.md
   "Iznākums sasniegts jau pirms vēlēšanām"; konteksta Notikums par 04.12.2025 likumu šeit nav
   izveidots). Izsludināšana — atsevišķs Notikums. LSM ziņa — tikai norāde.
-jautajums: >-
-  Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-17 "5/Lp15), 2.lasījums").
-  Statuss Solījumam pro-eksporta-nodoklis-neapstradatai-koksnei nav mainīts (paliek Nav vērtēts):
-  nodoklis ieviests jau pirms vēlēšanām (likums 04.12.2025, LV 2025/244.7), un šis Notikums to neatceļ,
-  bet samazina likmi ~15 reizes pirms piemērošanas sākuma; galīgais lasījums bez izsludināšanas
-  Statusu nedod. Redaktoram jāizlemj: (1) vai pēc izsludināšanas Solījums ar 5 €/m³ likmi joprojām
-  uzskatāms par sasniegtu pirms vēlēšanām (Nav vērtēts), vai Notikums "pret" pamato Daļēji izpildīts /
-  Nav izpildīts (Solījumā likme nav noteikta); (2) vai DRN par koksni, ko realizē ārpus ES un EEZ,
-  atbilst solītajam "eksporta nodoklim" (eksports ES iekšienē netiek aplikts; "zemas pievienotās
-  vērtības koksne" avotā nav definēta un šis nodoklis uz to neattiecas); (3) vai pievienot konteksta
-  Notikumu par 04.12.2025 likumu.
+jautajums: 'Statuss Solījumam pro-eksporta-nodoklis-neapstradatai-koksnei nav mainīts (paliek Nav vērtēts):
+  nodoklis ieviests jau pirms vēlēšanām (likums 04.12.2025, LV 2025/244.7), un šis Notikums to neatceļ, bet
+  samazina likmi ~15 reizes pirms piemērošanas sākuma; galīgais lasījums bez izsludināšanas Statusu nedod.
+  Redaktoram jāizlemj: (1) vai pēc izsludināšanas Solījums ar 5 €/m³ likmi joprojām uzskatāms par sasniegtu
+  pirms vēlēšanām (Nav vērtēts), vai Notikums "pret" pamato Daļēji izpildīts / Nav izpildīts (Solījumā likme
+  nav noteikta); (2) vai DRN par koksni, ko realizē ārpus ES un EEZ, atbilst solītajam "eksporta nodoklim"
+  (eksports ES iekšienē netiek aplikts; "zemas pievienotās vērtības koksne" avotā nav definēta un šis nodoklis
+  uz to neattiecas); (3) vai pievienot konteksta Notikumu par 04.12.2025 likumu.'
