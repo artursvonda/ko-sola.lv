@@ -25,6 +25,20 @@ solijumi:
       Saeima noraidīja nodošanu komisijām likumprojektam, kas pēc ziņas norādes ļautu priekšlaicīgi
       izņemt 2. pensiju līmeņa uzkrājumus, tātad šis likumprojekts solīto 2. līmeņa izņemšanas
       atļaušanu neieviesīs.
+balsojums:
+  saeima: 15
+  id: a74c1a02-58f9-4c35-acec-6ab0f1f5f964
+  laiks: 2026-12-03T14:31:28
+  motivs: Grozījumi Valsts fondēto pensiju likumā (18/Lp15), nodošana komisijām
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/e7e52bb8-8fd2-408d-acf8-34023fde7dcc/download/15.saeimas-2026.gada-rudens-sesija-11-vote.xml
+  kopa: { par: 29, pret: 32, atturas: 27 }
+  frakcijas:
+    AS: { par: 0, pret: 17, atturas: 17, nebalsoja: 2 }
+    JV: { par: 0, pret: 6, atturas: 0, nebalsoja: 0 }
+    LPV: { par: 15, pret: 0, atturas: 0, nebalsoja: 0 }
+    NA: { par: 0, pret: 0, atturas: 10, nebalsoja: 0 }
+    PRO: { par: 0, pret: 9, atturas: 0, nebalsoja: 0 }
+    SV/AJ: { par: 14, pret: 0, atturas: 0, nebalsoja: 0 }
 piezimes: >-
   Balsojums par nodošanu komisijām (VOTING_ID a74c1a02-58f9-4c35-acec-6ab0f1f5f964, 14:31:28);
   darba kārtības failā iznākums "Noraidīts". Likumprojekta saturu oficiālā avotā (LIVS) pārbaudīt
@@ -32,8 +46,6 @@ piezimes: >-
   ziņas norāde. Statuss nemainās: noraidīta tikai šī likumprojekta nodošana komisijām, ceļš uz
   iznākumu šajā sasaukumā paliek atvērts (cits likumprojekts iespējams) — pēc vertesana.md tas
   Nav izpildīts nedod. LSM ziņa — tikai norāde.
-jautajums: >-
-  Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-03 "18/Lp15") — pievienot
-  `balsojums` ar rīku. Lūdzu arī pārbaudīt LIVS likumprojekta 18/Lp15 saturu: vai tas tiešām paredz
-  2. pensiju līmeņa uzkrājumu (priekšlaicīgu) izņemšanu (to norāda tikai LSM ziņa), un vai tā
-  ietekme uz lpv-otra-pensiju-limena-uzkrajumu-izmaksa un sv-pensiju-2-limena-iznemsana ir tieša.
+jautajums: "Lūdzu arī pārbaudīt LIVS likumprojekta 18/Lp15 saturu: vai tas tiešām paredz 2. pensiju līmeņa
+  uzkrājumu (priekšlaicīgu) izņemšanu (to norāda tikai LSM ziņa), un vai tā ietekme uz
+  lpv-otra-pensiju-limena-uzkrajumu-izmaksa un sv-pensiju-2-limena-iznemsana ir tieša."
