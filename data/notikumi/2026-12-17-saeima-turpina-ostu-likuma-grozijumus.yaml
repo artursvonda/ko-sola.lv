@@ -30,10 +30,24 @@ solijumi:
       15. Saeima turpina likumprojektu, kas maina ostu pārvaldību (ostu padome ar trīs valsts un trīs
       pašvaldības ieceltiem locekļiem, padomes locekļu un pārvaldnieku atklāts konkurss, nomas un apbūves
       termiņu regulējums), — solis ceļā uz jaunu ostu pārvaldības modeli.
+balsojums:
+  saeima: 15
+  id: 928f9ca7-fb82-4c8e-9c09-1bc6d0cab472
+  laiks: 2026-12-17T23:23:06
+  motivs: Grozījumi Ostu likumā (Saeimas kārtības ruļļa 39.p. kārtībā) (109/Lp15), 1.lasījums
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/58de6d85-9a39-4eb9-86c3-2ed0a18b5987/download/15.saeimas-2026.gada-rudens-sesija-13-vote.xml
+  kopa: { par: 70, pret: 13, atturas: 0 }
+  frakcijas:
+    AS: { par: 37, pret: 0, atturas: 0, nebalsoja: 1 }
+    JV: { par: 5, pret: 0, atturas: 0, nebalsoja: 0 }
+    LPV: { par: 12, pret: 0, atturas: 0, nebalsoja: 1 }
+    NA: { par: 8, pret: 0, atturas: 0, nebalsoja: 1 }
+    PRO: { par: 8, pret: 0, atturas: 0, nebalsoja: 1 }
+    SV/AJ: { par: 0, pret: 13, atturas: 0, nebalsoja: 0 }
 piezimes: >-
   Lēmums turpināt 14. Saeimas likumprojektu (Kārtības ruļļa 39. p.) dod Procesā (vertesana.md).
   15. Saeimas numurs 109/Lp15 un iesniedzējs (Ministru kabinets, iesniegts 11.12.2026) pēc 13. sēdes darba
   kārtības atvērtajiem datiem (seq 00069, sēdes turpinājums 17.12.2026); 14. Saeimas numurs 1581/Lp14 pēc
   Saeimas aktualitātes saites uz 14. Saeimas LIVS (LIVS nav atvērts). Komisija lēmumu rosināt pārņemšanu
   pieņēma 16.12.2026.
-jautajums: "Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-17 \"Grozījumi Ostu likumā\")"
+jautajums: ""
