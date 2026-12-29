@@ -26,4 +26,4 @@ piezimes: >-
   Saturs pēc Saeimas preses relīzes (29.10.2026); likumprojekta numurs relīzē nav nosaukts. Pēc
   izsludināšanas jāvērtē, vai tas atbilst pro-ietekmes-uz-sabiedribu-novertejums-projektiem iznākumam
   (relīze apraksta tikai vēja parkus, ne visus lielos infrastruktūras projektus). LSM ziņa bija norāde.
-jautajums: "Balsojuma dati nav pieejami routine vidē (npm run --silent balsojums -- 2026-10-29 \"Ietekmes uz vidi novērtējuma likumā\": getaddrinfo ENOTFOUND data.gov.lv)"
+jautajums: "Balsojuma dati nav pieejami routine vidē (npm run --silent balsojums -- 2026-10-29 \"etekm\": getaddrinfo ENOTFOUND data.gov.lv)"
