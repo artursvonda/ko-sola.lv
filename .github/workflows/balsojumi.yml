@@ -1,0 +1,63 @@
+name: Balsojumi
+
+# Atvērtajiem `notikums/*` PR, kuru `jautajums` gaida balsojuma datus, pievieno `balsojums` no data.gov.lv
+# (routine vidē data.gov.lv nav sasniedzams). PR ar izmaiņām šajā rīkā — tikai izmēģinājums bez push.
+on:
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - .github/workflows/balsojumi.yml
+      - tools/papildini-balsojumus.js
+      - tools/lib/papildini-balsojumu.js
+      - tools/lib/balsojumi-avots.js
+      - tools/lib/balsojums.js
+
+permissions:
+  contents: write
+  pull-requests: read
+  actions: write
+
+concurrency: balsojumi-${{ github.event_name == 'pull_request' }}
+
+jobs:
+  papildini:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci
+      - name: Atvērto PR zari
+        run: |
+          mkdir "$RUNNER_TEMP/zari"
+          gh pr list --state open --limit 200 --json headRefName,isCrossRepository \
+            --jq '.[] | select(.isCrossRepository | not) | .headRefName | select(startswith("notikums/"))' |
+          while read -r zars; do
+            git worktree add -q --detach "$RUNNER_TEMP/zari/${zars#notikums/}" "origin/$zars"
+          done
+      - name: Papildina
+        run: npm run --silent papildini-balsojumus -- "$RUNNER_TEMP"/zari/*
+      - name: Izmaiņas (izmēģinājums)
+        if: github.event_name == 'pull_request'
+        run: for k in "$RUNNER_TEMP"/zari/*; do git -C "$k" --no-pager diff; done
+      - name: Push
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for k in "$RUNNER_TEMP"/zari/*; do
+            git -C "$k" diff --quiet && continue
+            zars="notikums/$(basename "$k")"
+            git -C "$k" commit -qam "Pievienots balsojums no data.gov.lv"
+            git -C "$k" push origin "HEAD:refs/heads/$zars"
+            # GITHUB_TOKEN push neiedarbina `pull_request` — CI palaiž tieši.
+            # Zaram, kas atdalīts pirms `workflow_dispatch` pievienošanas dati.yml, tas neizdodas — vajag push ar roku.
+            gh workflow run dati.yml --ref "$zars" || echo "::warning::$zars: CI nav palaists"
+          done
