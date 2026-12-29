@@ -39,6 +39,20 @@ solijumi:
     pamatojums: >-
       Likumprojekta mērķis ir novērst augstskolu izmantošanu negodprātīgai ekonomiskajai migrācijai,
       ko solījums formulē kā augstskolu izmantošanu lētā darbaspēka ieviešanai.
+balsojums:
+  saeima: 15
+  id: d15be475-6d01-4c62-a02f-0ff89c235993
+  laiks: 2026-12-10T14:26:33
+  motivs: Grozījumi Augstskolu likumā (Saeimas kārtības ruļļa 39.p. kārtībā) (25/Lp15), 1.lasījums
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/58de6d85-9a39-4eb9-86c3-2ed0a18b5987/download/15.saeimas-2026.gada-rudens-sesija-13-vote.xml
+  kopa: { par: 53, pret: 33, atturas: 2 }
+  frakcijas:
+    AS: { par: 37, pret: 0, atturas: 0, nebalsoja: 2 }
+    JV: { par: 7, pret: 0, atturas: 0, nebalsoja: 0 }
+    LPV: { par: 0, pret: 13, atturas: 0, nebalsoja: 0 }
+    NA: { par: 9, pret: 0, atturas: 0, nebalsoja: 0 }
+    PRO: { par: 0, pret: 5, atturas: 2, nebalsoja: 1 }
+    SV/AJ: { par: 0, pret: 15, atturas: 0, nebalsoja: 0 }
 piezimes: >-
   Lēmums turpināt 14. Saeimas likumprojektu (Kārtības ruļļa 39. p.) dod Procesā (vertesana.md).
   Likumprojekta numurs 1542/Lp14 pēc 14. Saeimas Izglītības, kultūras un zinātnes komisijas
@@ -46,4 +60,4 @@ piezimes: >-
   aktualitātē nav minēts, LIVS nav atvērts. Protokolā apspriestās detaļas (80% apmeklējums, ziņošana
   pēc piecām dienām, iespējama atskaitīšana un uzturēšanās atļaujas anulēšana) ir 14. Saeimas
   diskusija par risinājumu, ne galīgs teksts — apraksts balstīts uz 10.12.2026 aktualitāti.
-jautajums: "Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-10 \"Augstskolu likumā\")"
+jautajums: ""
