@@ -13,6 +13,7 @@
     "stabilitate": "node tools/stabilitate.js",
     "parskats": "node tools/parskats.js",
     "balsojums": "node tools/balsojums.js",
+    "papildini-balsojumus": "node tools/papildini-balsojumus.js",
     "test": "node --test \"tools/test/*.test.js\" \"lapa/test/*.test.js\"",
     "kandidati": "node tools/kandidati.js"
   },
@@ -23,7 +24,7 @@
     "ajv": "^8.20.0",
     "open-props": "^1.7.23",
     "satori": "^0.35.0",
-    "vite": "^8.3.3",
+    "vite": "^8.3.7",
     "wrangler": "^4.157.0",
     "yaml": "^2.9.1"
   }

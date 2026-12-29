@@ -20,3 +20,12 @@ avoti:
 nesakritiba: ""
 piezimes: "Paplašinātās programmas teksts identisks. Nav dalīts: viena apņemšanās (neatkarība no izpildvaras) divās jomās — budžeta veidošanā un tiesu atbalsta funkcijās; ja izpildīta tikai viena — daļēji izpildīts. Vērtē, vai normatīvi mainīti tā, ka tiesu budžeta veidošana un atbalsta funkcijas nav izpildvaras pārziņā. Atbildīgā: tiesu varas regulējums — TM; budžeta process — FM (nav pārbaudīts)."
 jautajums: ""
+statusa_mainas:
+  - datums: 2026-10-14
+    statuss: daleji-izpildits
+    notikumi: [2026-10-14-grozijumi-par-tiesu-varu-izsludinati]
+    pamatojums: >-
+      Izsludinātais likums (spēkā no 01.01.2027) palielina tiesu varas lomu abās Solījuma jomās: Tieslietu
+      padome var grozīt tiesu budžeta pieprasījumu, un Tiesu administrācija tai ir funkcionāli pakļauta.
+      Pilnīgas neatkarības nav: pieprasījums joprojām iet caur Tieslietu ministriju uz Finanšu ministriju, un
+      Tiesu administrācija paliek tieslietu ministra padotībā (vertesana.md: Daļēji izpildīts).

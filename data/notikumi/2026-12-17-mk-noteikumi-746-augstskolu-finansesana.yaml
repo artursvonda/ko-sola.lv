@@ -28,19 +28,10 @@ solijumi:
       proporcijām.
 piezimes: >-
   Notikuma datums — publicēšana "Latvijas Vēstnesī" (17.12.2026), kā citiem MK noteikumu
-  Notikumiem; noteikumus pieņēma 15.12.2026 — to apraksta atvērtais PR #167
-  (2026-12-15-mk-augstskolu-institucionala-finansesana), kas šajā zarā nav. Abi PR pievieno Statusa
-  maiņu tam pašam Solījumam: ja vispirms merge #167, šīs Statusa maiņas `statuss` jāmaina (vai
-  ieraksts jāizņem), jo Procesā → Procesā CI neatļauj. Fakti pēc Vēstneša teksta; snieguma
+  Notikumiem; noteikumus pieņēma 15.12.2026 — to apraksta Notikums
+  2026-12-15-mk-augstskolu-institucionala-finansesana. Fakti pēc Vēstneša teksta; snieguma
   finansējuma formula lapā ir attēls, tās svari nav pārbaudīti. Noteikumos nav vārda "kvalitāte";
   snieguma finansējuma kopsumma un tā attiecība pret studiju finansējumu nav noteikta (gadskārtējā
   budžetā). 22. punkts uz RSU un LU "Iekšējās drošības akadēmijas" konsorcija finansējumu līdz
   31.12.2027 attiecina MK 2006. gada noteikumus Nr. 994.
-jautajums: >-
-  Vai izsludinātie noteikumi Nr. 746 (spēkā no 31.12.2026, snieguma finansējums no 01.01.2027) ir
-  solītā iznākuma ("kvalitātes kritērijos un uz rezultātiem orientēta finansēšanas pieeja visās
-  valsts augstskolās") Izpildīts vai Daļēji izpildīts? Pret pilnu izpildi: studiju finansējums
-  sadalīts proporcionāli 2026. gada finansējumam, absolventu nodarbinātības rādītāji stājas spēkā tikai
-  15.11.2030, "kvalitātes kritēriji" tekstā nav nosaukti, snieguma finansējums pastāvēja arī
-  iepriekšējā kārtībā (MK relīze, PR #167). Melnrakstā — Procesā; redaktoram jāizlemj Statuss un
-  jāsaskaņo ar #167.
+jautajums: ""

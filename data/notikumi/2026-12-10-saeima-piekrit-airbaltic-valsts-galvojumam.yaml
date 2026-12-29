@@ -1,0 +1,52 @@
+id: 2026-12-10-saeima-piekrit-airbaltic-valsts-galvojumam
+datums: 2026-12-10
+nosaukums: Saeima piekrīt valsts galvojumam 175 milj. eiro apmērā par airBaltic saistībām
+apraksts: >-
+  Saeima 10.12.2026 pieņēma lēmumu "Par Saeimas piekrišanu valsts galvojuma sniegšanai par "Air
+  Baltic Corporation AS" saistībām": finanšu ministrs var sniegt valsts galvojumu 175 000 000 eiro
+  apmērā par airBaltic saistībām, lai izpildītu parādnieka darbības finansējuma otrās daļas
+  izmaksas nosacījumus restrukturizācijas procesā. Galvojums sedz otrās daļas pamatsummu
+  125 000 000 eiro un 50 000 000 eiro daļu, kas saistīta ar aizdevēju minimālo ienesīgumu par 1. un
+  2. tranšu. Pamats — "Air Baltic Corporation AS" finanšu stabilizācijas pasākumu likuma 5.1 pants un
+  Ministru kabineta 08.12.2026 lēmums; galvojumu sniedz saskaņā ar Eiropas Komisijas 01.12.2026
+  lēmumu (lieta SA.125281) un galvojuma līguma projektu. Lēmumu parakstījis Saeimas priekšsēdētājs
+  E. Smiltēns 10.12.2026; publicēts Latvijas Vēstnesī 11.12.2026 (Nr. 239).
+avoti:
+  - url: https://www.vestnesis.lv/op/2026/239.5
+    veids: vestnesis
+  - url: https://www.lsm.lv/raksts/zinas/ekonomika/10.12.2026-saeimas-galavards-airbaltic-sanems-valsts-galvojumu-lidz-175-miljoniem-eiro.a675512/
+    veids: zinas
+solijumi:
+  - id: sv-airbaltic-finansesanas-partrauksana
+    virziens: pret
+    pamatojums: >-
+      Saeima galīgi piekrīt valsts galvojumam 175 milj. eiro apmērā par airBaltic saistībām — jaunam
+      valsts atbalstam uzņēmumam, nevis valsts finansējuma pārtraukšanai.
+balsojums:
+  saeima: 15
+  id: 32849f4b-6ed1-4d81-9178-9dac0c9bbfdc
+  laiks: 2026-12-10T09:51:19
+  motivs: Par Saeimas piekrišanu valsts galvojuma sniegšanai par “Air Baltic Corporation AS” saistībām (35/Lm15)
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/58de6d85-9a39-4eb9-86c3-2ed0a18b5987/download/15.saeimas-2026.gada-rudens-sesija-13-vote.xml
+  kopa: { par: 74, pret: 18, atturas: 0 }
+  frakcijas:
+    AS: { par: 38, pret: 0, atturas: 0, nebalsoja: 0 }
+    JV: { par: 7, pret: 0, atturas: 0, nebalsoja: 0 }
+    LPV: { par: 11, pret: 4, atturas: 0, nebalsoja: 0 }
+    NA: { par: 10, pret: 0, atturas: 0, nebalsoja: 0 }
+    PRO: { par: 8, pret: 0, atturas: 0, nebalsoja: 0 }
+    SV/AJ: { par: 0, pret: 14, atturas: 0, nebalsoja: 1 }
+  komentars: Deputāte Jūlija Stepaņenko iesniegumā raksta, ka kļūdījusies balsojumā.  Viņas balsojums ir "PRET".
+piezimes: >-
+  Avots — Saeimas paziņojums Latvijas Vēstnesī (OP 2026/239.5). Šis ir atsevišķais Saeimas lēmums,
+  ko kā galvojuma nosacījumu paredz 26.11.2026 pieņemtie grozījumi airBaltic finanšu stabilizācijas
+  pasākumu likumā (Notikums 2026-11-26-saeima-airbaltic-galvojuma-grozijumi); lēmums atsaucas uz
+  likuma 5.1 pantu. Saistīts arī ar MK 24.11.2026 konceptuālo atbalstu. MK 08.12.2026 lēmums un EK 01.12.2026 lēmums
+  (SA.125281) minēti Saeimas lēmumā, bet nav atsevišķi Notikumi. Statuss nemainās: Saeimas
+  piekrišana atļauj, bet neliek finanšu ministram sniegt galvojumu (galvojuma līgums vēl jānoslēdz);
+  galvojums ir iespējamas valsts saistības par privāto aizdevēju finansējumu, nevis tiešs budžeta
+  maksājums; un lēmums neattiecas uz visu sasaukumu — valsts finansējuma pārtraukšana nākotnē nav
+  padarīta nereāla. Redaktora lēmums: tāpēc tas nav Nav izpildīts (vertesana.md); jāpārskata, ja
+  valsts galvojuma dēļ samaksā vai uzņēmumā iegulda no jauna. Saeimas preses relīze nav atrasta. Norāde uz faktu — LSM ziņa
+  (tikai saite).
+jautajums: ""

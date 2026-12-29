@@ -52,7 +52,7 @@
         "frakcijas": {
           "type": "object",
           "minProperties": 1,
-          "propertyNames": { "pattern": "^(bez_frakcijas|[A-ZĀČĒĢĪĶĻŅŠŪŽ!]+)$" },
+          "propertyNames": { "pattern": "^(bez_frakcijas|[A-ZĀČĒĢĪĶĻŅŠŪŽ!/]+)$" },
           "additionalProperties": { "$ref": "#/$defs/skaits" }
         },
         "komentars": { "type": "string" }
