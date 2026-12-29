@@ -23,9 +23,24 @@ solijumi:
       Grozījumi dod Valsts robežsardzei tiešas tiesības ar spēku un ieročiem atvairīt uzbrukumus valsts
       robežas infrastruktūrai — robežas aizsardzības stiprināšana un Valsts robežsardzes spēju attīstība,
       ko Solījums paredz.
+balsojums:
+  saeima: 14
+  id: 8c17bc3a-93cf-44e2-a35c-101aaed2b861
+  laiks: 2026-10-29T14:21:08
+  motivs: Grozījumi Valsts robežsardzes likumā (1593/Lp14), 2.lasījums, steidzams
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/862af970-46fb-4891-8d13-8e8f1472ce16/download/14.saeimas-2026.gada-rudens-sesija-13-vote.xml
+  kopa: { par: 85, pret: 0, atturas: 0 }
+  frakcijas:
+    AS: { par: 11, pret: 0, atturas: 0, nebalsoja: 0 }
+    JV: { par: 18, pret: 0, atturas: 0, nebalsoja: 2 }
+    LPV: { par: 8, pret: 0, atturas: 0, nebalsoja: 0 }
+    NA: { par: 11, pret: 0, atturas: 0, nebalsoja: 0 }
+    PRO: { par: 9, pret: 0, atturas: 0, nebalsoja: 0 }
+    ZZS: { par: 12, pret: 0, atturas: 0, nebalsoja: 1 }
+    bez_frakcijas: { par: 16, pret: 0, atturas: 0, nebalsoja: 0 }
 piezimes: >-
   Saturs pēc Saeimas preses relīzes (29.10.2026); likumprojektu numuri relīzē nav nosaukti (saitēs uz
   LIVS — 1593/Lp14 un 1594/Lp14, nav pārbaudīts; LIVS nav atvērts, robots.txt). Spēkā stāšanās datums
   relīzē nav norādīts. Solījums ir Nepārbaudāms — Statusa maiņas nav. Relīzē kā motivācija minēts
   hibrīdkarš un hibrīduzbrukumi robežas infrastruktūrai; migrācija un robežpārkāpēji nav minēti.
-jautajums: "Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-10-29 \"1593/Lp14), 2.lasījums\")"
+jautajums: ""
