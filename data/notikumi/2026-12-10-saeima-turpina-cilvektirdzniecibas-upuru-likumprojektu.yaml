@@ -20,6 +20,20 @@ solijumi:
     pamatojums: >-
       15. Saeima turpina likumprojektu, kas nosaka cilvēku tirdzniecības upuru atpazīšanas un atbalsta
       mehānismu un sadarbību ar Valsts policiju, — tiešs solis vēršanās pret cilvēktirdzniecību virzienā.
+balsojums:
+  saeima: 15
+  id: db26a0f9-a7ba-463e-aa4d-c80975d2bedc
+  laiks: 2026-12-10T17:01:32
+  motivs: Cilvēku tirdzniecības upuru atpazīšanas un atbalsta likums (Saeimas kārtības ruļļa 39.p. kārtībā) (61/Lp15), 1.lasījums
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/58de6d85-9a39-4eb9-86c3-2ed0a18b5987/download/15.saeimas-2026.gada-rudens-sesija-13-vote.xml
+  kopa: { par: 88, pret: 0, atturas: 0 }
+  frakcijas:
+    AS: { par: 35, pret: 0, atturas: 0, nebalsoja: 1 }
+    JV: { par: 7, pret: 0, atturas: 0, nebalsoja: 0 }
+    LPV: { par: 13, pret: 0, atturas: 0, nebalsoja: 1 }
+    NA: { par: 10, pret: 0, atturas: 0, nebalsoja: 0 }
+    PRO: { par: 8, pret: 0, atturas: 0, nebalsoja: 0 }
+    SV/AJ: { par: 15, pret: 0, atturas: 0, nebalsoja: 0 }
 piezimes: >-
   Lēmums turpināt 14. Saeimas likumprojektu (Kārtības ruļļa 39. p.) dod Procesā Pārbaudāmiem Solījumiem
   (vertesana.md); vienīgais iekļautais Solījums ir Nepārbaudāms, tāpēc Statusa maiņas nav. Likumprojekta
@@ -27,4 +41,4 @@ piezimes: >-
   numurs aktualitātē nav minēts. Tajā pašā lēmumā turpināti arī grozījumi Ukrainas civiliedzīvotāju
   atbalsta likumā (1571/Lp14, atsevišķs Notikums), Nacionālās drošības likumā (1584/Lp14) un
   Apcietinājumā turēšanas kārtības likumā (1453/Lp14).
-jautajums: "Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-10 \"Cilvēku tirdzniecības upuru\")"
+jautajums: ""
