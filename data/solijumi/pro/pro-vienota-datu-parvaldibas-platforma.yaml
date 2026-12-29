@@ -15,3 +15,11 @@ avoti:
 nesakritiba: ""
 piezimes: '"Atbalstīsim" + konkrēts objekts (vienota platforma) — Pārbaudāms (§2). 1. nodaļas pro-automatiska-datu-apmaina un pro-atverto-datu-pieejamiba — citi iznākumi. Atbildīgā: valsts pārvaldes digitālā transformācija — VARAM, kā esošajiem datu Solījumiem (nav pārbaudīts).'
 jautajums: ""
+statusa_mainas:
+  - datums: 2026-12-16
+    statuss: procesa
+    notikumi: [2026-12-16-mk-datu-parvaldibas-strategija-2026-2030]
+    pamatojums: >-
+      MK apstiprināja stratēģiju ar rīcības plānu, kas paredz esošo DAGR kā vienotu piekļuves punktu valsts
+      datiem, valsts pārvaldes datu modeli un metadatu standartu (līdz 31.12.2028) un datu kvalitātes
+      prasības — datēts formāls solis; standarti vēl jāizstrādā (vertesana.md: Procesā).
