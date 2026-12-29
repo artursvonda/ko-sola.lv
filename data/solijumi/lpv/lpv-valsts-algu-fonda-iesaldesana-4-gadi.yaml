@@ -15,3 +15,11 @@ avoti:
 nesakritiba: ""
 piezimes: "Pārbaudāms: algu fonds četrus gadus nav palielināts, izņemot no funkciju audita un štatu optimizācijas. Otrais teikums ir nosacījums, kas nosaka vērtēšanu → iekļauts citātā (§3). Iespējama spriedze ar lpv-prioritars-atalgojums-medicinai-izglitibai-drosibai un CVK atalgojuma Solījumiem (veselība, pedagogi, drošības struktūras), ja šo darbinieku algas maksā valsts iestādes vai kapitālsabiedrības — avots to neskaidro; Nesakritība nav ierakstīta, jo tie ir citi Solījumi. Iestāde nav pārbaudīta: valsts budžets un atlīdzība → FM; kapitālsabiedrību atlīdzību ietekmē arī kapitāla daļu turētāji (nozaru ministrijas)."
 jautajums: ""
+statusa_mainas:
+  - datums: 2026-12-01
+    statuss: procesa
+    notikumi: [2026-12-01-mk-amatpersonu-bazes-algu-iesaldesana-2027]
+    pamatojums: >-
+      MK atbalsta likumprojektu, kas 2027. gadā saglabā bāzes mēnešalgas 2026. gada līmenī, — formāls solis
+      algu iesaldēšanas virzienā, bet tikai vienam gadam un tikai bāzes mēnešalgām, nevis visam valsts
+      iestāžu un kapitālsabiedrību algu fondam uz 4 gadiem (vertesana.md: Procesā).
