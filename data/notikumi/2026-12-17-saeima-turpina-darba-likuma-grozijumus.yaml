@@ -30,6 +30,20 @@ solijumi:
       aizsardzību darbiniekiem (darba samaksas kavējums, smagi slima bērna kopšana) un darba devēju
       pienākumus, izmantojot augsta riska mākslīgā intelekta sistēmas, — solis ceļā uz izmaiņām darbinieku
       tiesību regulējumā.
+balsojums:
+  saeima: 15
+  id: 846dce7e-9c8e-4508-aa5e-eee5b08d0c41
+  laiks: 2026-12-17T23:47:31
+  motivs: Grozījumi Darba likumā (Saeimas kārtības ruļļa 39.p. kārtībā) (77/Lp15), 1.lasījums
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/58de6d85-9a39-4eb9-86c3-2ed0a18b5987/download/15.saeimas-2026.gada-rudens-sesija-13-vote.xml
+  kopa: { par: 69, pret: 13, atturas: 0 }
+  frakcijas:
+    AS: { par: 34, pret: 0, atturas: 0, nebalsoja: 4 }
+    JV: { par: 4, pret: 0, atturas: 0, nebalsoja: 1 }
+    LPV: { par: 14, pret: 0, atturas: 0, nebalsoja: 0 }
+    NA: { par: 9, pret: 0, atturas: 0, nebalsoja: 0 }
+    PRO: { par: 8, pret: 0, atturas: 0, nebalsoja: 1 }
+    SV/AJ: { par: 0, pret: 13, atturas: 0, nebalsoja: 0 }
 piezimes: >-
   Lēmums turpināt 14. Saeimas likumprojektu (Kārtības ruļļa 39. p.) dod Procesā (vertesana.md), bet
   vienīgais iekļautais Solījums ir Nepārbaudāms — Statusa maiņas nav. 15. Saeimas numurs 77/Lp15,
@@ -37,9 +51,7 @@ piezimes: >-
   (A. Skride) pēc 13. sēdes darba kārtības atvērtajiem datiem (seq 00076, sēdes turpinājums 17.12.2026);
   14. Saeimas numurs 1022/Lp14 pēc komisijas 08.12.2026 aktualitātes saites uz 14. Saeimas LIVS (LIVS nav
   atvērts). Saeimas paziņojumi nenosaka, vai virsstundu piemaksas minimālais apmērs mainās.
-jautajums: >-
-  Balsojuma dati nav pieejami routine vidē (npm run balsojums -- 2026-12-17 "Grozījumi Darba likumā").
-  Virziens pro-darba-tiesibu-izmainas-ar-lbas: likumprojekts ir jaukts — Saeimas paziņojumi apraksta
-  papildu darbinieku aizsardzību, bet arī paplašina koplīgumu iespējas noteikt virsstundu apmaksas
-  nosacījumus un maina dīkstāves regulējumu, nenosakot, vai tas darbiniekiem labvēlīgāk; vai "progresīvas
-  izmaiņas" virziens ir "par" (vai Solījumu neiekļaut)?
+jautajums: 'Virziens pro-darba-tiesibu-izmainas-ar-lbas: likumprojekts ir jaukts — Saeimas paziņojumi apraksta
+  papildu darbinieku aizsardzību, bet arī paplašina koplīgumu iespējas noteikt virsstundu apmaksas nosacījumus
+  un maina dīkstāves regulējumu, nenosakot, vai tas darbiniekiem labvēlīgāk; vai "progresīvas izmaiņas"
+  virziens ir "par" (vai Solījumu neiekļaut)?'
