@@ -1,0 +1,46 @@
+id: 2026-12-10-saeima-kompensaciju-likums-meza-zemes-maina
+datums: 2026-12-10
+nosaukums: 15. Saeima turpina izskatīt grozījumus kompensāciju likumā par aizsargājamām teritorijām — meža zemes maiņa (58/Lp15)
+apraksts: >-
+  15. Saeima 10.12.2026 Kārtības ruļļa 39. panta kārtībā ar 86 balsīm par nolēma turpināt izskatīt
+  iepriekšējā sasaukumā nepabeigtos grozījumus likumā "Par kompensāciju par saimnieciskās darbības
+  ierobežojumiem aizsargājamās teritorijās" (58/Lp15), kas papildina kompensāciju veidus ar meža zemes
+  maiņas iespēju. Atbildīgā — Tautsaimniecības, agrārās, vides un reģionālās politikas komisija.
+avoti:
+  - url: https://www.saeima.lv/lv/aktualitates/deputati-turpinas-vertet-aizsargajamo-teritoriju-paplasinasanu-un-kompensaciju-mehanismus/
+    veids: saeima
+solijumi:
+  - id: lpv-kompensacijas-zemes-ipasniekiem-par-ierobezojumiem
+    virziens: par
+    pamatojums: >-
+      Likumprojekts papildina kompensāciju veidus zemes īpašniekiem par saimnieciskās darbības
+      ierobežojumiem aizsargājamās teritorijās ar meža zemes maiņas iespēju.
+  - id: as-dabas-aizliegumi-tikai-ar-kompensacijam
+    virziens: par
+    pamatojums: >-
+      Likumprojekts paplašina kompensāciju veidus par dabas aizsardzības ierobežojumiem (meža zemes maiņa),
+      tieši skarot solīto kompensāciju pieejamību par šiem ierobežojumiem.
+  - id: jv-kompensacijas-lidzdaliba-prognozejami-noteikumi
+    virziens: par
+    pamatojums: >-
+      Likumprojekts papildina kompensāciju veidus par saimnieciskās darbības ierobežojumiem dabas
+      teritorijās ar meža zemes maiņu — daudzveidīgākas kompensācijas.
+balsojums:
+  saeima: 15
+  id: 7a1be617-2f6d-4ad1-8e22-69c35a57eee3
+  laiks: 2026-12-10T16:33:02
+  motivs: Grozījumi likumā “Par kompensāciju par saimnieciskās darbības ierobežojumiem aizsargājamās teritorijās” (Saeimas kārtības ruļļa 39.p. kārtībā) (58/Lp15), 1.lasījums
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/58de6d85-9a39-4eb9-86c3-2ed0a18b5987/download/15.saeimas-2026.gada-rudens-sesija-13-vote.xml
+  kopa: { par: 86, pret: 0, atturas: 0 }
+  frakcijas:
+    AS: { par: 34, pret: 0, atturas: 0, nebalsoja: 1 }
+    JV: { par: 7, pret: 0, atturas: 0, nebalsoja: 0 }
+    LPV: { par: 12, pret: 0, atturas: 0, nebalsoja: 1 }
+    NA: { par: 10, pret: 0, atturas: 0, nebalsoja: 0 }
+    PRO: { par: 8, pret: 0, atturas: 0, nebalsoja: 0 }
+    SV/AJ: { par: 15, pret: 0, atturas: 0, nebalsoja: 0 }
+piezimes: >-
+  Saeimas aktualitāte par kompensāciju likumu saka tikai, ka deputāti "turpinās skatīt" saistītos
+  grozījumus; lēmumu turpināt apstiprina balsojums (motīvā — "Saeimas kārtības ruļļa 39.p. kārtībā",
+  58/Lp15). Saturs pēc aktualitātes; LIVS nav atvērts.
+jautajums: ""
