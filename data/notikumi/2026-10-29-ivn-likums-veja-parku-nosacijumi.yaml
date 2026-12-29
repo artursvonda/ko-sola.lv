@@ -22,8 +22,23 @@ solijumi:
       Vēja parku ierosinājumu noraidīšanu likums sasaista ar kumulatīvās ietekmes novērtējumu arī uz ainavu
       un iedzīvotāju dzīves kvalitāti — tieši Solījumā prasītais novērtējuma tvērums vēja parkiem; 14.
       Saeimas galīgais lasījums pirms 03.11.2026 Statusu nemaina (vertesana.md).
+balsojums:
+  saeima: 14
+  id: 9b4dccc8-2d30-42fd-acd0-02c95bd9fd60
+  laiks: 2026-10-29T17:44:11
+  motivs: Grozījumi likumā “Par ietekmes uz vidi novērtējumu” (947/Lp14), 3.lasījums
+  datu_avots: https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/862af970-46fb-4891-8d13-8e8f1472ce16/download/14.saeimas-2026.gada-rudens-sesija-13-vote.xml
+  kopa: { par: 54, pret: 23, atturas: 3 }
+  frakcijas:
+    AS: { par: 7, pret: 0, atturas: 2, nebalsoja: 1 }
+    JV: { par: 19, pret: 0, atturas: 0, nebalsoja: 2 }
+    LPV: { par: 0, pret: 4, atturas: 0, nebalsoja: 1 }
+    NA: { par: 11, pret: 0, atturas: 0, nebalsoja: 0 }
+    PRO: { par: 0, pret: 8, atturas: 1, nebalsoja: 0 }
+    ZZS: { par: 13, pret: 0, atturas: 0, nebalsoja: 0 }
+    bez_frakcijas: { par: 4, pret: 11, atturas: 0, nebalsoja: 1 }
 piezimes: >-
   Saturs pēc Saeimas preses relīzes (29.10.2026); likumprojekta numurs relīzē nav nosaukts. Pēc
   izsludināšanas jāvērtē, vai tas atbilst pro-ietekmes-uz-sabiedribu-novertejums-projektiem iznākumam
   (relīze apraksta tikai vēja parkus, ne visus lielos infrastruktūras projektus). LSM ziņa bija norāde.
-jautajums: "Balsojuma dati nav pieejami routine vidē (npm run --silent balsojums -- 2026-10-29 \"etekm\": getaddrinfo ENOTFOUND data.gov.lv)"
+jautajums: ""
