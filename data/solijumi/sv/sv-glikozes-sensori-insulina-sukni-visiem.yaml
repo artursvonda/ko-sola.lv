@@ -15,3 +15,14 @@ avoti:
 nesakritiba: ""
 piezimes: "Punkts dalīts (§1), sk. sv-pacientu-lidzmaksajumu-samazinasana. Sensori un sūkņi — uzskaitījums zem viena darbības vārda, nedalīts (§1); ja kompensēts tikai viens, vērtējams kā daļēji izpildīts. Pārbaudāms: kompensācija pieejama diabēta pacientiem neatkarīgi no vecuma vai nē. Pašreizējie vecuma ierobežojumi nav pārbaudīti. VM — kompensējamo medicīnisko ierīču sistēma."
 jautajums: ""
+statusa_mainas:
+  - datums: 2026-12-23
+    statuss: daleji-izpildits
+    notikumi: [2026-12-23-mk-glikozes-sensori-1-tipa-diabetam]
+    pamatojums: >-
+      Izsludināti MK noteikumi Nr. 789 (spēkā no 01.01.2027) nosaka 75% kompensāciju nepārtrauktās
+      glikozes monitorēšanas sensoriem pacientiem ar 1. tipa cukura diabētu no 18 gadu vecuma, līdz
+      šim tos kompensējot tikai atsevišķām grupām — daļa no uzskaitītā (sensori); insulīna sūkņu
+      kompensācija neatkarīgi no vecuma nav noteikta, un sensoru kompensācija neattiecas uz visiem
+      diabēta pacientiem (piem., 2. tipa diabēts ārpus grūtniecības), tāpēc ne Izpildīts
+      (vertesana.md: Daļēji izpildīts; Solījuma piezīmes: ja kompensēts tikai viens — daļēji).
