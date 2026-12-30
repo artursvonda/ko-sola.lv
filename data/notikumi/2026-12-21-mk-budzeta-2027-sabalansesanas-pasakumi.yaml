@@ -1,0 +1,145 @@
+id: 2026-12-21-mk-budzeta-2027-sabalansesanas-pasakumi
+datums: 2026-12-21
+nosaukums: Valdību veidojošie partneri vienojas par 2027. gada budžeta sabalansēšanas pasākumiem un strukturālajām reformām
+apraksts: >-
+  Finanšu ministrija 21.12.2026 paziņoja, ka valdību veidojošie partneri panākuši politisku vienošanos
+  par 2027. gada budžeta jautājumiem, kas iekļauti FM informatīvajā ziņojumā "Par veicamajām
+  strukturālajām reformām un pasākumiem, kas iekļaujami likumprojektā "Par valsts budžetu 2027.
+  gadam"…". Izdevumus plānots samazināt par 131,7 milj. eiro un ieņēmumus palielināt par aptuveni
+  167,5 milj. eiro (kopā 299,1 milj. eiro 2027. gadā). Pasākumi: atlīdzības izdevumu samazinājums par
+  5% (ar izņēmumiem drošības, migrācijas, labklājības un citām iestādēm) un vēlēto amatpersonu
+  atalgojuma iesaldēšana; Klimata un enerģētikas ministrijas likvidēšana (vides politika un Valsts
+  vides dienests — Viedās administrācijas un reģionālās attīstības ministrijai, enerģētikas un
+  klimata politika — Satiksmes ministrijai, kas kļūst par Transporta un infrastruktūras ministriju);
+  SPRK un Konkurences padomes apvienošana; Sabiedrības integrācijas fonda likvidēšana no 01.04.2027;
+  LVAF, Meža attīstības, Medību saimniecības attīstības un Zivju fonda finansējuma samazinājums par
+  30%; augstskolu dotāciju samazinājums par 5,2 milj. eiro; politisko partiju finansējuma atsaistīšana
+  no minimālās algas (−3,5 milj. eiro) un NVO fonda izdevumu samazinājums par 1,9 milj. eiro 2027.
+  gadā. Ieņēmumu pusē: UIN 15% (lielajiem uzņēmumiem) un 10% (pārējiem) likme 2018.–2026. gada
+  nesadalītās peļņas sadalei no 01.07.2027 līdz 30.06.2029; PVN svaigiem augļiem, ogām un dārzeņiem
+  12% → 21% no 01.04.2027; mikrouzņēmumu nodokļa iesācēju režīma apgrozījuma slieksnis 12 000 → 30 000
+  eiro; fiksētā IIN režīms personām, kas pārceļ nodokļu rezidenci uz Latviju; imigrācijas nodevu un
+  TUA ieņēmumi. Papildu finansējums: kompensējamām zālēm 40,3 milj., pedagogu atalgojuma
+  paaugstināšanas grafikam 15 milj., IIN atvieglojumam par apgādājamiem no 01.07.2027 13,8 milj.,
+  lauksaimniecībai 38,8 milj. eiro; "Rail Baltica" 2027. gadam 81 milj. eiro (31 milj. rezervēti
+  valsts budžetā, 20 milj. no TUA nodevām, 30 milj. no emisijas kvotu izsolēm). Budžeta projektu MK
+  plānots apstiprināt 09.02.2027 un Saeimā iesniegt 10.02.2027; 2027. gadu Latvija sāks ar pagaidu
+  budžetu.
+avoti:
+  - url: https://www.fm.gov.lv/lv/jaunums/budzets2027-valdibu-veidojosie-partneri-vienojas-par-galvenajiem-budzeta-jautajumiem
+    veids: cits
+  - url: https://www.lsm.lv/raksts/zinas/ekonomika/21.12.2026-valdiba-virza-uz-saeimu-valsts-budzeta-projektu-vienojas-ienemumus-palielinat-par-1675-miljoniem-eiro.a677159/
+    veids: zinas
+solijumi:
+  - id: lpv-pvn-partikai-10-procenti
+    virziens: pret
+    pamatojums: >-
+      Vienošanās paredz svaigiem augļiem, ogām un dārzeņiem samazināto 12% PVN likmi no 01.04.2027
+      aizstāt ar 21%, tātad samazinātā likme pārtikai tiek sašaurināta, nevis paplašināta un
+      samazināta līdz 10%.
+  - id: sv-pvn-5-partikai-edinasanai-viesmilibai
+    virziens: pret
+    pamatojums: >-
+      PVN svaigiem augļiem, ogām un dārzeņiem plānots celt no 12% uz 21%, tātad PVN pārtikai
+      pieaug, nevis samazinās līdz 5%.
+  - id: pro-samazinata-pvn-pirmas-nepieciesamibas-precem
+    virziens: pret
+    pamatojums: >-
+      Samazinātā PVN likme tiek atņemta svaigiem augļiem, ogām un dārzeņiem — pirmās
+      nepieciešamības pārtikas precēm.
+  - id: as-nodoklu-politikas-stabilitate
+    virziens: pret
+    pamatojums: >-
+      2027. gada budžeta paketē plānotas vairāku nodokļu likmju un bāzes izmaiņas (PVN, UIN,
+      mikrouzņēmumu nodoklis, jauns fiksētā IIN režīms), kas ir pretēji apņēmībai pārtraukt
+      nodokļu regulāru pārskatīšanu.
+  - id: na-atvieglots-nodoklu-rezims-mazajiem-videjiem-uznemumiem
+    virziens: par
+    pamatojums: >-
+      Mikrouzņēmumu nodokļa iesācēju režīma apgrozījuma slieksni plānots paaugstināt no 12 000 līdz
+      30 000 eiro, paplašinot atvieglotā nodokļu režīma pieejamību mazajiem uzņēmumiem.
+  - id: sv-ministriju-apvienosana
+    virziens: par
+    pamatojums: >-
+      Vienošanās paredz likvidēt Klimata un enerģētikas ministriju, tās funkcijas nododot citām
+      ministrijām, tātad ministriju skaits samazinātos.
+  - id: lpv-valsts-iestazu-un-ministriju-apvienosana
+    virziens: par
+    pamatojums: >-
+      Plānota Klimata un enerģētikas ministrijas likvidēšana ar funkciju nodošanu citām ministrijām
+      un SPRK un Konkurences padomes apvienošana.
+  - id: jv-klimata-vides-dabas-politika-viena-ministrija
+    virziens: pret
+    pamatojums: >-
+      Vides politiku plānots nodot Viedās administrācijas un reģionālās attīstības ministrijai, bet
+      klimata politiku — Transporta un infrastruktūras ministrijai, tātad klimata un vides politika
+      nonāktu dažādās ministrijās.
+  - id: jv-instituciju-ar-lidzigam-funkcijam-apvienosana
+    virziens: par
+    pamatojums: >-
+      Plānota tirgus uzraudzības iestāžu — SPRK un Konkurences padomes — apvienošana.
+  - id: jv-ministriju-funkciju-parskatisana
+    virziens: par
+    pamatojums: >-
+      Klimata un enerģētikas ministrijas funkcijas plānots sadalīt starp Viedās administrācijas un
+      reģionālās attīstības ministriju un Satiksmes (Transporta un infrastruktūras) ministriju,
+      mainot ministriju funkciju sadalījumu.
+  - id: lpv-kp-sprk-ptac-apvienosana
+    virziens: par
+    pamatojums: >-
+      Plānota SPRK un Konkurences padomes apvienošana — divas no trim solītajām iestādēm; PTAC
+      vienošanās nav minēts.
+  - id: sv-sabiedribas-integracijas-fonda-likvidesana
+    virziens: par
+    pamatojums: >-
+      Vienošanās paredz Sabiedrības integrācijas fondu likvidēt no 01.04.2027, tā programmas nododot
+      citām ministrijām.
+  - id: jv-demokratijas-fonds
+    virziens: pret
+    pamatojums: >-
+      Sabiedrības integrācijas fondu plānots likvidēt, nevis pārveidot par Demokrātijas fondu.
+  - id: pro-nvo-fonda-pakapenisks-pieaugums
+    virziens: pret
+    pamatojums: >-
+      NVO fonda izdevumus 2027. gadā plānots samazināt par 1,9 milj. eiro, nevis palielināt.
+  - id: lpv-valsts-algu-fonda-iesaldesana-4-gadi
+    virziens: par
+    pamatojums: >-
+      Plānots samazināt valsts iestāžu atlīdzības izdevumus par 5% (ar izņēmumiem) un iesaldēt
+      vēlēto amatpersonu atalgojumu 2027. gadā.
+  - id: jv-pedagogu-atalgojums-pec-mk-grafika
+    virziens: par
+    pamatojums: >-
+      Pedagogu atalgojuma paaugstināšanas grafikam 2027. gadā paredzēti papildu 15 milj. eiro.
+  - id: lpv-pedagogu-atalgojuma-palielinasana
+    virziens: par
+    pamatojums: >-
+      Pedagogu atalgojuma paaugstināšanai 2027. gadā paredzēti papildu 15 milj. eiro.
+  - id: as-pedagogu-atalgojuma-celsana
+    virziens: par
+    pamatojums: >-
+      Pedagogu atalgojuma paaugstināšanas grafikam 2027. gadā paredzēti papildu 15 milj. eiro;
+      sasaiste ar slodzes sakārtošanu vienošanās nav minēta.
+  - id: sv-rail-baltica-finansesanas-partrauksana
+    virziens: pret
+    pamatojums: >-
+      "Rail Baltica" 2027. gadam plānoti 81 milj. eiro, tātad finansēšana turpinās.
+  - id: lpv-rail-baltica-tikai-ar-es-finansejumu
+    virziens: pret
+    pamatojums: >-
+      No 81 milj. eiro "Rail Baltica" 2027. gadā 31 milj. plānots rezervēt valsts budžetā un 20 milj.
+      segt no TUA nodevām — nacionāls, ne ES finansējums.
+piezimes: >-
+  Avots ir FM relīze (21.12.2026) par politisku vienošanos un FM informatīvo ziņojumu; relīze
+  Ministru kabineta sēdi nemin — par MK ārkārtas sēdi 21.12.2026 liecina tikai LSM ziņa (norāde,
+  tikai saite). MK protokollēmums un ziņojuma pilnais teksts TAP nav skatīti (tapportals.mk.gov.lv
+  netiek atvērts — robots.txt). Statusa maiņu nav: tā ir politiska vienošanās / informatīvais
+  ziņojums, pasākumi vēl jāiestrādā budžeta likumprojektu paketē (Saeimā plānots iesniegt
+  10.02.2027) — nav ne likumprojekts Saeimā, ne TAP publicēts projekts, ne pieņemts pretējs
+  normatīvs (vertesana.md, Procesā / Nav izpildīts). jv-demokratijas-fonds, sv-pvn-5-partikai-edinasanai-viesmilibai,
+  lpv-pvn-partikai-10-procenti — Nav izpildīts vērtējams, kad SIF likvidēšana / PVN likmes maiņa būs
+  pieņemta likumā. pro-samazinata-pvn-pirmas-nepieciesamibas-precem ir Nepārbaudāms.
+  lpv-kp-sprk-ptac-apvienosana: vienošanās aptver tikai SPRK un Konkurences padomi (bez PTAC) —
+  izpildes gadījumā vērtējams kā daļējs. Termiņi KEM likvidēšanai un SPRK/KP apvienošanai relīzē nav
+  norādīti.
+jautajums: ""
