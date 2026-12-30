@@ -15,3 +15,11 @@ avoti:
 nesakritiba: ""
 piezimes: "Robežgadījums pārbaudāmībai: konkrēts pasākums ar nosauktu objektu (prezidentūra notiek vai nē) — Pārbaudāms; „sekmīga” nav mērāma. „izmantojot iespējas Latvijas atpazīstamības stiprināšanai” — mērķis, nav dalīts. Nav pārbaudīts, kad prezidentūra paredzēta un vai tā iekrīt Saeimas pilnvaru laikā. Prezidentūras koordinācija — ĀM (pieņēmums, nav pārbaudīts; iespējams, Valsts kanceleja). Prioritāte „… prezidentūrā Eiropas Savienības Padomē …” pārklāta šeit."
 jautajums: ""
+statusa_mainas:
+  - datums: 2026-12-22
+    statuss: procesa
+    notikumi: [2026-12-22-mk-es-prezidentura-2028-finansejums]
+    pamatojums: >-
+      Formāls solis ceļā uz iznākumu (vertesana.md, Procesā): MK 22.12.2026 lēmums (prot. Nr. 70, 104. §)
+      pārdala prezidentūras finansējumu 2027.–2029. gadam un izveido 138 terminētas amata vietas
+      prezidentūras sagatavošanai; prezidentūra paredzēta 2028. gada otrajā pusē.
