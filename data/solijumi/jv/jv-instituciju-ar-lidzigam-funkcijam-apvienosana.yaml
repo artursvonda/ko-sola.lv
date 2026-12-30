@@ -15,3 +15,11 @@ avoti:
 nesakritiba: ""
 piezimes: "Tikai paplašinātā programma. Nav apvienots ar jv-ministriju-funkciju-parskatisana: cits konkrēts iznākums (iestāžu apvienošana), statuss var atšķirties. CVK „funkciju nepārklāšanos” šeit nav pievienota (sk. jv-ministriju-funkciju-parskatisana). Pārbaudāms: institūcijas ar līdzīgām funkcijām apvienotas vai nē; skaits nav noteikts. VK (valsts pārvaldes iekārta; pieņēmums, nav pārbaudīts)."
 jautajums: ""
+statusa_mainas:
+  - datums: 2026-12-22
+    statuss: procesa
+    notikumi: [2026-12-22-mk-valsts-administracijas-skolas-likvidacija]
+    pamatojums: >-
+      MK rīkojums Nr. 854 ir formāls, datēts solis: Valsts administrācijas skola ar 01.03.2027 tiek
+      likvidēta un tās uzdevumus pārņem Valsts kanceleja; apvienošana vēl nav notikusi (vertesana.md:
+      Procesā). Solījumā nav noteikts apvienojamo iestāžu skaits.
