@@ -1,0 +1,77 @@
+id: 2026-12-29-robezsardze-skyshield-es-finansejums
+datums: 2026-12-29
+nosaukums: EK apstiprina robežsardzes dronu un pretdronu projektu "SkyShield" ar 30,3 milj. eiro ES finansējumu
+apraksts: >-
+  Iekšlietu ministrija 29.12.2026 paziņoja, ka Eiropas Komisija apstiprinājusi tās pieteikumu projektam
+  "SkyShield" ("SkyShield: UAS and C-UAS Solutions for EU External Border Surveillance"). Valsts
+  robežsardzei piešķirti 40,4 milj. eiro, no tiem 30,3 milj. eiro ir ES finansējums no Finansiālā
+  atbalsta instrumenta robežu pārvaldībai un vīzu politikai (2021.–2027. gada periods). 36 mēnešos
+  plānots iegādāties dažāda lieluma dronus, stacionāras un mobilas pretdronu sistēmas, kas atklāj,
+  identificē un neitralizē neatļautus dronus uz sauszemes un jūras robežas, kā arī komandvadības un
+  analītikas komplektus, un apmācīt operatorus. Projekts attiecas uz robežu ar Krieviju un Baltkrieviju
+  un Baltijas jūras piekrasti. Sākta iepirkumu dokumentācijas sagatavošana.
+avoti:
+  - url: https://www.iem.gov.lv/lv/droni2912
+    veids: cits
+  - url: https://www.lsm.lv/raksts/zinas/latvija/29.12.2026-latvijas-robezas-aizsardzibai-par-40-miljoniem-eiro-pirks-dronus-un-pretdronu-sistemas.a677918/
+    veids: zinas
+solijumi:
+  - id: jv-es-finansejums-austrumu-robezai
+    virziens: par
+    pamatojums: >-
+      Valsts robežsardzei piešķirti 30,3 milj. eiro ES finansējuma ārējās robežas, arī robežas ar
+      Krieviju un Baltkrieviju, uzraudzībai un aizsardzībai.
+  - id: jv-austrumu-robezas-stiprinasana
+    virziens: par
+    pamatojums: >-
+      Finansējums paredzēts Valsts robežsardzes dronu, pretdronu un komandvadības spējām uz robežas ar
+      Krieviju un Baltkrieviju.
+  - id: jv-pretgaisa-dronu-un-pretdronu-spejas
+    virziens: par
+    pamatojums: >-
+      Projekts finansē dronu floti un stacionāras un mobilas pretdronu sistēmas Valsts robežsardzei.
+  - id: jv-iekslietu-dienestu-kapacitate
+    virziens: par
+    pamatojums: >-
+      Valsts robežsardze, viens no Solījumā nosauktajiem dienestiem, saņem finansējumu jaunam
+      aprīkojumam un operatoru apmācībai.
+  - id: na-iekslietu-dienestu-kapacitate
+    virziens: par
+    pamatojums: >-
+      Iekšlietu dienestam — Valsts robežsardzei — piešķirti 40,4 milj. eiro aprīkojumam un operatoru
+      apmācībai.
+  - id: as-policijas-robezsardzes-vugd-stiprinasana
+    virziens: par
+    pamatojums: >-
+      Valsts robežsardzei piešķirts finansējums tehnoloģiskajam nodrošinājumam — droniem un pretdronu
+      sistēmām.
+  - id: as-dronu-un-pretdronu-spejas
+    virziens: par
+    pamatojums: >-
+      Projekts finansē dronu un pretdronu spēju izveidi Valsts robežsardzē; vietējo ražotāju iesaiste
+      paziņojumā nav minēta.
+  - id: as-speciga-es-austrumu-robeza
+    virziens: par
+    pamatojums: >-
+      ES piešķir finansējumu Savienības ārējās robežas uzraudzībai Latvijā, arī posmos ar Krieviju un
+      Baltkrieviju.
+  - id: pro-viedas-austrumu-robezas-infrastruktura
+    virziens: par
+    pamatojums: >-
+      Projekts finansē gaisa novērošanas tehnoloģijas un reāllaika datu apmaiņas un analītikas rīkus
+      austrumu robežas uzraudzībai.
+  - id: lpv-pretdronu-aizsardzibas-sistema
+    virziens: par
+    pamatojums: >-
+      Uz robežas plānotas stacionāras un mobilas sistēmas, kas atklāj, identificē un neitralizē
+      neatļautus dronus.
+piezimes: >-
+  Datums ir Iekšlietu ministrijas paziņojuma diena; Eiropas Komisijas lēmuma datums un numurs paziņojumā
+  nav norādīts, pats lēmums nav atrasts. Statusa maiņu nav: iepirkumi vēl nav izsludināti, un avots
+  neapliecina citu Procesā formālo soli (vertesana.md). jv-es-finansejums-austrumu-robezai vērtē pēc
+  tā, vai ES finansējums austrumu robežai palielinājās — paziņojumā nav salīdzinājuma ar iepriekšējo
+  finansējumu. na-iekslietu-dienestu-kapacitate vērtē pēc dienestu amata vietu vai finansējuma
+  pieauguma — viena projekta piešķīrums to vēl neapliecina. lpv-pretdronu-aizsardzibas-sistema —
+  sistēma vēl nav iepirkta, un projekts aptver robežu, ne visu valsts teritoriju. Pārējie Solījumi ir
+  Nepārbaudāmi.
+jautajums: ""
